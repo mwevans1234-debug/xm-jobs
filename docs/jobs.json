@@ -1,7 +1,53 @@
 {
-  "updated": "2026-11-29T15:18:23Z",
-  "count": 2364,
+  "updated": "2026-11-30T18:42:46Z",
+  "count": 2246,
   "jobs": [
+    {
+      "id": "332065e7d186",
+      "title": "Director HR Employee Customer Experience",
+      "company": "UT Southwestern Medical Center",
+      "location": "Dallas, Texas",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/5983401380?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-30",
+      "description": "WHY UT SOUTHWESTERN? With over 75 years of excellence in Dallas-Fort Worth, Texas, UT Southwestern is committed to excellence, innovation, teamwork, and compassion. As a world-renowned medical and research center, we strive to provide the best possible care, resources, and benefits for our valued employees. Ranked as the No. 1 hospital in Dallas-Fort Worth according to U.S. News & World Report , we invest in you with opportunities for career growth and development to align with your future goal\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "79fadd3da724",
+      "title": "Commissioning Program Technical Manager, Global Cx Program, AWS Commissioning",
+      "company": "Amazon",
+      "location": "Old Sixth Ward, Houston",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/5983447547?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-30",
+      "description": "Description Application deadline: Nov 23, 2026 AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we're the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply c\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "69c28d612f96",
+      "title": "Customer Experience Administrator",
+      "company": "Ferguslea Properties",
+      "location": "Ottawa, Ottawa region",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/5983281289?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-30",
+      "description": "Job Responsibility: Ferguslea Properties is the proud owner and operator of Accora Village, Canada's largest privately owned rental community. Accora Village is comprised of over 2,400 homes and over 9,000 residents in the west-end of Ottawa. The community is 150 acres of tree lined streets, ideal for people interested in an active and healthy lifestyle.Ferguslea Properties is committed to providing our residents and community with a best-in-class experience. Reporting to the Customer Experienc\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
     {
       "id": "1121fb2a852f",
       "title": "Sales & Client Experience Specialist",
@@ -77,6 +123,82 @@
       "tags": [
         "cx",
         "insights"
+      ]
+    },
+    {
+      "id": "1ee52fc07448",
+      "title": "Digital Lending & CX Analyst",
+      "company": "Ascend Bank",
+      "location": "Wallingford, New Haven County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5982996102?se=wkXEW-3s8RGETO7aVjyYsg&utm_medium=api&utm_source=638f9cc6&v=BFBE2ECA8BC4B3EDDC6CE0EB6BB0FEA2641D2DAB",
+      "posted": "2026-11-29",
+      "description": "Job Description Job Description \\n \\n \\n \\n \\n POSITION DESCRIPTION: \\n The Digital Lending & Customer Experience (CX) Analyst is a customer\u2011centric role within the Digital Banking team responsible for delivering a seamless, high\u2011quality digital lending experience across consumer and indirect dealer channels. This hybrid position blends hands-on digital lending execution with proactive customer experience oversight, process optimization and innovation. The Analyst is the primary driver from app\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "93b032dcb8ec",
+      "title": "Customer Experience Consultant",
+      "company": "Deloitte",
+      "location": "Birmingham, Jefferson County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/5982906376?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-29",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "e8fa464919a4",
+      "title": "Customer Experience Manager - Insurance Sector",
+      "company": "Massenhove Recruitment Limited",
+      "location": "South East England, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/5982742015?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-29",
+      "description": "Customer Experience Manager Location: UK Industry: Insurance / Motor Insurance Broking The Opportunity We are looking for an experienced Customer Experience Manager to lead and develop a customer service team within a busy insurance business. This is a hands-on management role combining customer experience, team leadership, operational performance and credit control responsibilities. You will be responsible for ensuring customers receive an efficient, fair and professional service while maintai\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "9fa201a3b4e7",
+      "title": "Resident Experience Manager",
+      "company": "Campus Living Centres",
+      "location": "Guelph, Wellington region",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/5982664006?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-29",
+      "description": "Job Description Job Description Position Summary and Job Magnitude \\n The Resident Experience Manager serves as the primary connection between residents and the property management team. This role ensures a positive, supportive, and engaging living environment by providing exceptional communication, timely issue resolution, and consistent community-building efforts. The Resident Experience Manager builds strong relationships with residents, coordinates service needs, supports daily building ope\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "3f586be72154",
+      "title": "Customer Experience Manager",
+      "company": "Laura",
+      "location": "Kelowna, Central Okanagan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/5982532057?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-29",
+      "description": "How will you support the team? As part of Management, the Store Assistant Manager possesses a passion for fashion and customer service. They recruit and lead a winning team that provides a unique and memorable shopping experience to every customer. They foster a vibrant, fun, energetic and enjoyable store environment. Act as a stylist to build a personalized wardrobe to the customer. Develop and coach a team on exemplary customer service, the promotion of different programs, product knowledge a\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
       ]
     },
     {
@@ -287,6 +409,21 @@
       "description": "How will you support the team? As a Team Leader, you possess a passion for fashion and customer service. You will be part of a winning team that provides a unique and memorable shopping experience to every customer. You will be joining a Company focused on the development and career growth of its employees. Act as a stylist to build a personalized wardrobe to the customer. Develop and train the sales team on exemplary customer service, the promotion of different programs, product knowledge and \u2026",
       "source": "adzuna",
       "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "9fc8bf2d68fe",
+      "title": "Customer Experience Representative",
+      "company": "FCX Performance",
+      "location": "Strongsville, Cuyahoga County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5981612930?se=wNy4aO3s8RGs7__DVouI5A&utm_medium=api&utm_source=638f9cc6&v=5415B0313B8A05B2E6D3B05DA5EE149E3DB1B84A",
+      "posted": "2026-11-28",
+      "description": "Our company culture is friendly, fun with healthy competition and rewards. At Applied Industrial Technologies, we offer integrity, inclusion, and career advancement. Individual contribution and ideas are encouraged and welcomed. At Applied Maintenance Supplies and Solutions (MSS)/a division of Applied Industrial, the Customer Experience Representative role has an immediate impact on our customers, on our company performance, and on personal earnings. This is a fantastic opportunity for a strong\u2026",
+      "source": "adzuna",
+      "country": "US",
       "tags": [
         "cx"
       ]
@@ -758,7 +895,7 @@
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/details/5980857655?utm_medium=api&utm_source=638f9cc6",
       "posted": "2026-11-27",
-      "description": "The team works on improving customer experience for real estate workflow platforms, focusing on service delivery and operational excellence. What you will do Own and evolve the customer service model across multiple platforms. Lead and develop a large CX and Operations organization across two countries. Drive excellence in customer support, onboarding, and operational delivery. Oversee customer-facing functions including support teams and QA programs. What they look for Extensive senior leaders\u2026",
+      "description": "The team works on improving customer experience for real estate workflow platforms, focusing on service delivery and operational excellence. What you will do Own and evolve the customer service model across multiple platforms. Lead and develop a large CX and Operations organization across two countries. Drive excellence in customer support, onboarding, and operational delivery. Oversee customer-facing functions including support teams and QA\u2026 Full job description and one-click apply on Keywordi\u2026",
       "source": "adzuna",
       "country": "GB",
       "tags": [
@@ -804,7 +941,7 @@
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/details/5980857432?utm_medium=api&utm_source=638f9cc6",
       "posted": "2026-11-27",
-      "description": "Ownership of the path from insight to decision, building compelling data stories that inform strategic decisions. What you will do Frame ambiguous problems and lead complex analyses to evaluate options. Build models and metrics to measure impact and program health. Drive alignment across diverse work portfolios, surfacing risks and tradeoffs. What they look for Strong analytical skills with experience building models that turn data into recommendations. Experience driving cross-functional progr\u2026",
+      "description": "Ownership of the path from insight to decision, building compelling data stories that inform strategic decisions. What you will do Frame ambiguous problems and lead complex analyses to evaluate options. Build models and metrics to measure impact and program health. Drive alignment across diverse work portfolios, surfacing risks and tradeoffs. What they look for Strong analytical skills with experience building models that turn data into\u2026 Full job description and one-click apply on Keywordise.",
       "source": "adzuna",
       "country": "GB",
       "tags": [
@@ -909,6 +1046,21 @@
       "location": "Coppell, Dallas",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5981163856?se=3LeOtAfs8RGv7veKqAY-_g&utm_medium=api&utm_source=638f9cc6&v=EB9A617F85A9CFF31D6555EE7B62502A45EE58E9",
+      "posted": "2026-11-27",
+      "description": "The Customer Experience Coordinator IV manages customer journey analysis and service improvement work, maintains CRM and account interaction data, reviews customer feedback and complaints, coordinates cross-functional action plans, and identifies trends in experience metrics to recommend process improvements. Manage customer journey maps, analyze pain points, and prioritize service improvements. Maintain CRM data, lifecycle campaigns, contact strategies, and account interaction tracking. Review\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "5015ce997896",
+      "title": "Customer Experience Coordinator IV",
+      "company": "Brinks",
+      "location": "Coppell, Dallas",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5981163856?se=wNy4aO3s8RGs7__DVouI5A&utm_medium=api&utm_source=638f9cc6&v=EB9A617F85A9CFF31D6555EE7B62502A45EE58E9",
       "posted": "2026-11-27",
       "description": "The Customer Experience Coordinator IV manages customer journey analysis and service improvement work, maintains CRM and account interaction data, reviews customer feedback and complaints, coordinates cross-functional action plans, and identifies trends in experience metrics to recommend process improvements. Manage customer journey maps, analyze pain points, and prioritize service improvements. Maintain CRM data, lifecycle campaigns, contact strategies, and account interaction tracking. Review\u2026",
       "source": "adzuna",
@@ -2839,7 +2991,7 @@
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/details/5978574206?utm_medium=api&utm_source=638f9cc6",
       "posted": "2026-11-25",
-      "description": "Someone who can guide teams through transitions and keep adoption steady. The work sits with a CX change team that pairs with program managers and stakeholders across the business. What you will do Lead change strategies across customer experience initiatives and align plans with project timelines Design and run change plans based on the Prosci method, including communication and training Coordinate training and reinforcement activities that make adoption stick and show measurable return What t\u2026",
+      "description": "Someone who can guide teams through transitions and keep adoption steady. The work sits with a CX change team that pairs with program managers and stakeholders across the business. What you will do Lead change strategies across customer experience initiatives and align plans with project timelines Design and run change plans based on the Prosci method, including communication and training Coordinate training and reinforcement activities that\u2026 Full job description and one-click apply on Keywordi\u2026",
       "source": "adzuna",
       "country": "GB",
       "tags": [
@@ -3133,7 +3285,7 @@
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/details/5978561441?utm_medium=api&utm_source=638f9cc6",
       "posted": "2026-11-25",
-      "description": "The CX Program Management team handles complex portfolios including Salesforce migrations and operating model redesigns, requiring strong governance and stakeholder alignment to deliver measurable outcomes. What you will do Lead and chair enterprise transformation programs and steering committees. Define program objectives, roadmaps, and governance frameworks for success. Manage risks, dependencies, and financials while providing data-driven recommendations. What they look for Strong program ma\u2026",
+      "description": "The CX Program Management team handles complex portfolios including Salesforce migrations and operating model redesigns, requiring strong governance and stakeholder alignment to deliver measurable outcomes. What you will do Lead and chair enterprise transformation programs and steering committees. Define program objectives, roadmaps, and governance frameworks for success. Manage risks, dependencies, and financials while providing data-driven\u2026 Full job description and one-click apply on Keywordi\u2026",
       "source": "adzuna",
       "country": "GB",
       "tags": [
@@ -5975,6 +6127,21 @@
       "location": "San Francisco, California",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5974813845?se=tD4Jswfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=638f9cc6&v=5C311DF5C15E2F4E7E5D2A3EACDC994B925BC2B9",
+      "posted": "2026-11-22",
+      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "244caaa1552f",
+      "title": "Associate Program Manager, Customer Experience",
+      "company": "Kikoff",
+      "location": "San Francisco, California",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5974813845?se=1BfVZu3s8RGcKPwAAL_ZKg&utm_medium=api&utm_source=638f9cc6&v=5C311DF5C15E2F4E7E5D2A3EACDC994B925BC2B9",
       "posted": "2026-11-22",
       "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
       "source": "adzuna",
@@ -15138,6 +15305,21 @@
       "location": "Sydney, Sydney Region",
       "remote": false,
       "url": "https://www.adzuna.com.au/details/5964050422?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-11-13",
+      "description": "Sydney (AU) - Pitt St Full time R39890 Customer Experience Director Job Description About the Role As the CX Director of Domain Workflow Solutions (DWS), you will lead the end-to-end customer experience and operational service model across our Realhub, Campaigntrack, Engage and Real Time Agent (RTA) platforms. Reporting to the General Manager, DWS, you'll oversee a large, distributed CX and Operations function across Australia and the Philippines, ensuring customers receive a consistent, reliab\u2026",
+      "source": "adzuna",
+      "country": "AU",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "c9b82fb0f3d3",
+      "title": "Customer Experience Director",
+      "company": "CoStar Realty Information, Inc.",
+      "location": "Sydney, Sydney Region",
+      "remote": false,
+      "url": "https://www.adzuna.com.au/land/ad/5964050422?se=qK0TjO3s8RG0udurTGNW-A&utm_medium=api&utm_source=638f9cc6&v=85D0BA0D1D96131CADB389F746D084CC3951FBB9",
       "posted": "2026-11-13",
       "description": "Sydney (AU) - Pitt St Full time R39890 Customer Experience Director Job Description About the Role As the CX Director of Domain Workflow Solutions (DWS), you will lead the end-to-end customer experience and operational service model across our Realhub, Campaigntrack, Engage and Real Time Agent (RTA) platforms. Reporting to the General Manager, DWS, you'll oversee a large, distributed CX and Operations function across Australia and the Philippines, ensuring customers receive a consistent, reliab\u2026",
       "source": "adzuna",
@@ -29115,6 +29297,21 @@
       ]
     },
     {
+      "id": "d6d46f37adf7",
+      "title": "Commissioning Program Technical Manager, Global Cx Program, AWS Commissioning",
+      "company": "Amazon",
+      "location": "Denver, Colorado",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5954299023?se=1BfVZu3s8RGcKPwAAL_ZKg&utm_medium=api&utm_source=638f9cc6&v=DA2E70D721BBFC2FEFB2FFB4CE0BBA2914BCF163",
+      "posted": "2026-11-05",
+      "description": "Application deadline: Dec 3, 2026 AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain \u2014 and we\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
       "id": "afa04a71cebb",
       "title": "Customer Experience Manager - Worker Compensation",
       "company": "WorkFocus Australia",
@@ -34472,2012 +34669,6 @@
       "tags": [
         "cx",
         "insights"
-      ]
-    },
-    {
-      "id": "ea7593301b7a",
-      "title": "Director Customer Experience, Patient Journey",
-      "company": "Baylor Genetics",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946714656?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "JOB SUMMARY The Director, Customer Experience, Patient Journey leads the end-to-end patient experience strategy, priorities and improvement roadmap. This role uses patient research, voice-of-customer feedback and operational data to identify needs and measure improvement. The Director works across Commercial, Client Services, Clinical Support, RCM, laboratory operations, Technology and Marketing to advance patient onboarding, ordering, TRFs, consent, reports and other journey improvements. This\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "a3ac9417685a",
-      "title": "Assistant Store Director, Customer Experience",
-      "company": "Saks",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946666305?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "WHO WE ARE: Saks OFF 5TH is a destination for off-price luxury fashion. Its 12 stores serve primarily as a selling channel for residual inventory from Neiman Marcus, Saks Fifth Avenue and Bergdorf Goodman, offering a compelling assortment of high-end designers and everyday favorites at the best prices. Saks OFF 5th is part of Exemplar Luxury Group, the luxury collective uniting coveted brands with unrivaled customer experiences. Job Description: WHO WE ARE: Saks OFF 5TH is the premier destinati\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "451e82a709e0",
-      "title": "CX Research & Measurement Lead",
-      "company": "Baylor Genetics",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946648579?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "JOB SUMMARY The CX Research & Measurement Lead owns Baylor Genetics\u2019 enterprise customer experience research and measurement strategy across the patient and provider journeys and all three CX value streams. This role establishes the roadmap, standards and governance for Voice of Customer, customer insights and experience measurement programs; conducts customer and competitive research; and synthesizes customer, operational, market and competitive intelligence to inform executive decisions, jour\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "8508f22258d0",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=_Iy7S1zU8RGbzOofqBVJtA&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "f1acd616a68a",
-      "title": "Customer Experience Analyst",
-      "company": "GM",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946599602?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job Description The Customer Experience Analyst \u2013 OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem, with a focus on operational performance, service delivery, data quality\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "d44e1027e1a7",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=_Iy7S1zU8RGbzOofqBVJtA&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "35ee07954795",
-      "title": "Lead Product Manager Branded Card Digital Customer Experience",
-      "company": "Wells Fargo",
-      "location": "Charlotte, Mecklenburg County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946901686?se=DvS-TFzU8RGLuaLp3C98BA&utm_medium=api&utm_source=638f9cc6&v=356B291CBA15D68DD7526D9F34C50B8D66804AEA",
-      "posted": "2026-10-30",
-      "description": "About This Role: Wells Fargo is seeking a Lead Product Manager to help shape the digital customer experience for branded card products. This strategic individual contributor will define future-state roadmaps and lead enterprise initiatives involving customer-facing digital communications, fraud awareness, application experiences, and other active customer efforts. The ideal candidate is a self-directed, critical thinker who can identify opportunities, develop business cases, translate complex n\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "64535ab642a8",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Grandview Heights, Franklin County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946904616?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=D7495994686CC252118D52020A6BC9C4EAA144E6",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "f0f626f667d9",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Penbrook, Dauphin County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946904557?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "e2255a2520f0",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Capitol, Richmond",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946902944?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "e205b70975f6",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Five Points, Wake County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946900810?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=26C5263C106E3C4B0235742B3C2D2F2932C53DA4",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "d8828f91521b",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Springfield, Sangamon County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946899494?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "ed16f4bba7f1",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Atlanta, Fulton County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946898223?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=32508814A016E3C7E81E6B6471A6800C6D556CCC",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "0b69001c3841",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Nashville, Davidson County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946892656?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=CAC95E51E0FDB4469599EF7ABC22DDBB51075C12",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "e2a67fc9935b",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Tumwater, Thurston County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946888408?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=4C1CDFC56096B20F239DE201F8D1AC641017F458",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "a5ca0251c064",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Madison, Dane County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946882914?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=DCB596448BB4237F691EDD9B6C0788F7D1D3F98A",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "ea7b1f007437",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Lansing, Ingham County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946881988?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=00AD03D926EC89A4E0DD9BDEE3D66EDF70E3FB56",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "3855a384332c",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Edgewood, Richland County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946881066?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=24A7500CB52429FD21356F26FA735644D0F6A219",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "3f8121203d74",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Uptown, Marion County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946879266?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=674D28107D39C349AE7B555C0545B6285E45445A",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "f718d9e2f391",
-      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
-      "company": "Cardinal Health",
-      "location": "Boston, Suffolk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946877646?se=9lv1TVzU8RGnxN_eV60qYA&utm_medium=api&utm_source=638f9cc6&v=6CE1DE359EA6589D4B5AF33FD352A6456C06EEBA",
-      "posted": "2026-10-30",
-      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex"
-      ]
-    },
-    {
-      "id": "49c19d023d9f",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=1ohUUFzU8RGwqc_Z3ch-gw&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "bbb5c96393f5",
-      "title": "B2B Order Management & Customer Insights Specialist",
-      "company": "The RiteScreen Manufacturing Company",
-      "location": "Export, Westmoreland County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946850371?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Turn Data Into Delight for Our Customers \u2014 Export, PA Join RiteScreen, the industry leader in window and door screen solutions, as a B2B Order Management & Customer Insights Specialist. This is a high-impact role supporting our largest, most strategic accounts. You\u2019ll orchestrate complex orders, surface insights from data, and drive cross-functional collaboration to continually raise the bar. Could this be you? Do you thrive on solving intricate problems and nurturing strong client relationship\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "32a665d9ad99",
-      "title": "Manager Customer Insights - Walmart",
-      "company": "Tyson Sales and Distribution",
-      "location": "Springdale, Washington County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946774903?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Management Level: 87 Work Shift: 1ST SHIFT (United States of America) SUMMARY: The position supports the Walmart Senior Customer Development Manager and leads the development of actionable insights, customer planning, and financial reporting for the team. The role leverages a variety of resources, including Retail Link, Nielsen, Circana, Madrid, Scintilla, syndicated panel data, shopper marketing data, and industry studies. Duties and Responsibilities Provides recommendations, solutions, and th\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "22e05488008d",
-      "title": "Customer Experience Strategist",
-      "company": "BlueCross BlueShield of South Carolina",
-      "location": "Columbia, Richland County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946774090?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Summary Why should you join the BlueCross BlueShield of South Carolina family of companies? Other companies come and go, but we've been part of the national landscape for more than seven decades, with our roots firmly embedded in the South Carolina community. We are the largest insurance company in South Carolina \u2026 and much more. We are one of the nation's leading administrators of government contracts. We operate one of the most sophisticated data processing centers in the Southeast. We also h\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "654aabb09abc",
-      "title": "Senior Delivery Consultant VoC",
-      "company": "Genesys",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946686948?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Be the one building AI-powered experiences where they matter most. At Genesys, we help organizations create better customer experiences through AI-powered experience orchestration. Our platform connects people, systems, data and AI to help organizations deliver more personalized service, improve operational efficiency and build stronger customer relationships. Help build, support and operate technology used by more than 8,000 organizations in over 100 countries \u2013 moving AI from possibility to p\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "9d65dfb3dcf3",
-      "title": "Manager Customer Insights - Walmart",
-      "company": "Tyson Foods",
-      "location": "Springdale, Washington County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946529278?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job Details: SUMMARY: The position supports the Walmart Senior Customer Development Manager and leads the development of actionable insights, customer planning, and financial reporting for the team. The role leverages a variety of resources, including Retail Link, Nielsen, Circana, Madrid, Scintilla, syndicated panel data, shopper marketing data, and industry studies. Duties and Responsibilities Provides recommendations, solutions, and thought leadership for assigned categories. Leads and devel\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "692a3fecba99",
-      "title": "Customer Experience Associate- Huachuca Mini Mall",
-      "company": "Army Air Force Exchange Service",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946909172?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job Description Responsible for driving the customer experience through proactive and customer focused behaviors and actions. Actively evaluates customers' needs by listening, providing solutions, and making recommendations to maximize customer satisfaction and Exchange brand loyalty. Who We Are THE ARMY & AIR FORCE EXCHANGE SERVICE, ALSO KNOWN AS \u201cTHE EXCHANGE,\u201d IS THE RETAILER ON US ARMY AND AIR FORCE INSTALLATIONS WORLDWIDE. AN $8 BILLION ENTERPRISE RANKED AMONG THE TOP RETAILERS; THE EXCHAN\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "aa2059abbaad",
-      "title": "Team Leader - Customer Experience FT (Bulverde) (35337)",
-      "company": "Goodwill San Antonio",
-      "location": "Wetmore, Bexar County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946907782?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Description Work for GOOD at Goodwill Do you want to make a difference in your community while earning a paycheck? Would you like to help your community and environment every day that you come to work? Looking for a job that provides meaning as well as personal and professional development? Goodwill San Antonio is one of the largest and most dynamic social enterprises in San Antonio. We are an entrepreneurial non-profit that provides employees the opportunity to innovate, grow and discover new \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "61e060357d81",
-      "title": "Manager Technical Customer Support (Curator of Customer Experience)",
-      "company": "RTA Fleet",
-      "location": "Peoria, Maricopa County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946780427?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Hybrid \u2014 Glendale, Arizona Do you get a little too excited when the call queue is empty? Do you know your CSAT, TTFR, TTR, and handle time without having to look them up? Do you see a recurring support ticket and immediately start wondering whether we can eliminate the root cause instead of answering it for the 100th time? Good. Keep reading. RTA is looking for a Manager, Technical Customer Support to lead our Tier 1 and Tier 2 Customer Support teams and help us continue raising the bar on what\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "164f67b99df3",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=QmL1VVzU8RGRHZ-5SzG_oA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "2498c98b8d32",
-      "title": "Customer Experience Specialist at Timber Hollow Apartments",
-      "company": "Cottonwood Residential",
-      "location": "Fairfield, Butler County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946908771?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "About Cottonwood Residential Cottonwood Residential is a forward-thinking, fully integrated real estate company focused on the multifamily sector. We combine deep expertise in asset and property management with a commitment to operational excellence across a growing national portfolio. We don\u2019t just manage communities \u2014 we elevate them. About the Role The Customer Experience Specialist plays a key role in delivering an elevated living experience across Cottonwood Residential communities. As the\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "953ce0e67253",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=IrTaV1zU8RGwsLBvQ4mQSA&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "d9bf716b4bc1",
-      "title": "Internal Operations & Customer Experience Manager",
-      "company": "A-Advanced Septic Services",
-      "location": "Auburn, King County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946668371?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Description Internal Operations & Customer Experience Manager Company: A Advanced Septic and Construction Services Pay Type: Salary Pay Range: $100k \u2013 $125k DOE Reports to: Operations Manager and Chief Operating Officer Work Location: On-Site (Auburn, WA) Position Summary The Internal Operations & Customer Experience Manager leads the CSR and dispatch teams and oversees the customer experience from the first inquiry through scheduling, service completion, and follow-up. The primary focus is tea\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f4cecbd79f4e",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=pOFLWlzU8RGbzOofqBVJtA&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "120d876052a6",
-      "title": "Customer Experience Performance Lead",
-      "company": "Iberdrola",
-      "location": "Glasgow, Scotland",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5946677632?se=gmbtWlzU8RGLuaLp3C98BA&utm_medium=api&utm_source=638f9cc6&v=A07613DA0096E7A196D2C823A91FC58A4E9DB9A2",
-      "posted": "2026-10-30",
-      "description": "Job Title - Customer Experience Performance Lead Location - ScottishPower HQ, Scotland (Hybrid working with regular travel across SP Energy Networks operational locations) Salary  benefits - \u00a355,000 - \u00a368,750 per annum Closing date \u2013 4th November 2026 Help us create a better future, quicker This is an exceptional opportunity to shape how customer experience is understood and improved across SP Energy Networks. As Customer Experience Performance Lead, you will drive measurable improvement in cus\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c7fbacae3e5e",
-      "title": "Customer Experience Manager",
-      "company": "Vitality",
-      "location": "Strand, Central London",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5946677107?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Team \u2013 Insights Lab Working Pattern - Hybrid \u2013 2 days per week in the Vitality London, Bournemouth or Stockport Office. Full time hours per week. We are happy to discuss flexible working! Top 3 skills needed for this role Extensive Enterprise CX Leadership Advanced Evidence-Based Decision Making Proven Executive-Level Influence What This Role is All About We\u2019re looking for a senior Customer Experience Manager to lead how customer evidence shapes enterprise priorities, strategic decisions and me\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "0ee60101a91a",
-      "title": "Customer Experience Manager",
-      "company": "Sainsbury's",
-      "location": "UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5946655890?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "What you'll be doing: Taking responsibility for the overall customer experience across the store from the checkout to back of house ensuring we deliver on our customer commitments Managing the front-end checkout operation, ensuring all our customers are served in line with our expectations Managing operations in our petrol station (If your shop has one) People management is a big part of the role, managing performance and capability, conducting disciplinaries and ensuring scheduling and pay are\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "348d2617d79b",
-      "title": "Lead Customer Experience Manager",
-      "company": "Sainsbury's",
-      "location": "London, UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5946655801?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "What you'll be doing: Lead a team of managers to make sure every single one of our customers has a great experience in store everywhere from the checkouts to the petrol station. Planning for upcoming key trading activity and events by working closely with the rest of the store leadership team Regularly taking full accountability for the store in the absence of a store manager, role modelling and coaching for high standards and efficiency across the store. Running operations at our checkout area\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "96c72917a507",
-      "title": "Customer Experience Manager",
-      "company": "Sainsbury's",
-      "location": "Bracknell, Berkshire",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5946655828?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "What you'll be doing: Taking responsibility for the overall customer experience across the store from the checkout to back of house ensuring we deliver on our customer commitments Managing the front-end checkout operation, ensuring all our customers are served in line with our expectations Managing operations in our petrol station (If your shop has one) People management is a big part of the role, managing performance and capability, conducting disciplinaries and ensuring scheduling and pay are\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "8ba1611e36ab",
-      "title": "Customer Experience Performance Lead",
-      "company": "Iberdrola",
-      "location": "Glasgow, Scotland",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5946677632?se=7Ag1XFzU8RGLuaLp3C98BA&utm_medium=api&utm_source=638f9cc6&v=A07613DA0096E7A196D2C823A91FC58A4E9DB9A2",
-      "posted": "2026-10-30",
-      "description": "Job Title - Customer Experience Performance Lead Location - ScottishPower HQ, Scotland (Hybrid working with regular travel across SP Energy Networks operational locations) Salary  benefits - \u00a355,000 - \u00a368,750 per annum Closing date \u2013 4th November 2026 Help us create a better future, quicker This is an exceptional opportunity to shape how customer experience is understood and improved across SP Energy Networks. As Customer Experience Performance Lead, you will drive measurable improvement in cus\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "45b80c6b618e",
-      "title": "Specialist, Customer Experience Transformation",
-      "company": "BCAA",
-      "location": "Indian Head, Regina region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5946722488?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Why BCAA? Feel proud of what you do and help shape the future of BC at a BC Top Employer. We\u2019re driven by purpose \u2013 delivering peace of mind to one in three BC households with insurance, roadside assistance, auto repair, Evo Car Share and Evolve E-Bike Share. With a long history of keeping roads safe and giving back in ways that build stronger communities, we offer a wide variety of meaningful, rewarding careers that move BC forward. We are currently hiring a Regular Full-Time Specialist, Custo\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "3adb26752bb7",
-      "title": "Customer Experience Associate-2",
-      "company": "TD Bank",
-      "location": "Edmonton, Edmonton region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5946695087?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Work Location: Edmonton, Alberta, Canada Hours: 15 Line of Business: Personal & Commercial Banking Pay Details: 22.50 - 28.33 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actu\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "12238c3b9bc5",
-      "title": "Residential Experience Manager",
-      "company": "UnitingCare",
-      "location": "Australia",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5945871247?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Resident Experience Manager | BlueCare Aged Care Facilities Employment Term: Permanent Full-Time Opportunity Location: Overseeing multiple BlueCare Aged Care Facilities Remuneration: Attractive industry salary package  Super  Not-for-Profit Salary Packaging Make a meaningful difference with BlueCare We're looking for someone who believes exceptional aged care is about more than clinical outcomes. It's about creating experiences that bring comfort, dignity, connection and joy to every resident, \u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "other"
-      ]
-    },
-    {
-      "id": "b1efa68b3433",
-      "title": "Customer Insights and Reporting Officer (Customer Portfolio Management)",
-      "company": "Queensland Government",
-      "location": "Australia",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5946153150?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Working under the direction of the Principal Customer Insights and Reporting Officer, you will analyse service data, highlight unresolved enquiries and service gaps, and contribute to overseeing corrective actions that support customers and delivery teams. Why join QPT? * Drive customer-focused improvements: Use data and insights to identify customer pain points, service delivery gaps and opportunities to enhance customer experiences. * Shape service delivery outcomes: Contribute to initiatives\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "3499c8b6a398",
-      "title": "Director Customer Experience, Provider Journey",
-      "company": "Baylor Genetics",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946778980?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "JOB SUMMARY The Director, Customer Experience, Provider Journey leads the end-to-end provider experience strategy, priorities and improvement roadmap. This role uses provider research, voice-of-customer feedback and operational data to identify needs and measure improvement. The Director works across Commercial, Client Services, Clinical Support, RCM, laboratory operations, Technology and Marketing to advance provider onboarding, ordering, TRFs, consent, reports and other journey improvements. \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "d5fcf5c3afe7",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5947015965?se=KkmaYiHV8RGGCOFuy44SDg&utm_medium=api&utm_source=638f9cc6&v=DE259863ED2537F041240487D4DC79766107278A",
-      "posted": "2026-10-30",
-      "description": "Achieve more with Volt Volt is immediately hiring for Customer Experience Business Analyst in Fountain Vly, CA As a Customer Experience Business Analyst , you will: Engage with various client\u2019s business units including Customer Satisfaction Division, Aftersales Parts Ordering support to understand their needs and work collaboratively to identify and scope a solution to meet those needs. Engage with client\u2019s and other vendor partners to develop applications to meet the needs of the various busin\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "87252b08aa6b",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=KkmaYiHV8RGGCOFuy44SDg&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "ca196d52cbae",
-      "title": "Procurement Customer Experience Analyst",
-      "company": "McLane",
-      "location": "Heidenheimer, Bell County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946744491?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Take your career further with McLane! McLane teammates, the driving force behind our success, are diverse professionals who work together seamlessly to keep our operations running smoothly. As a teammate, you will pair your dedication, expertise, and collaborative spirit with your fellow teammates to serve America\u2019s most beloved brands. McLane leaders think long-term, act with purpose, and inspire high performance. They lead with accountability, communicate clearly, and drive results through co\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "39c27e533a7f",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=KkmaYiHV8RGGCOFuy44SDg&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "d64d00c0f8fb",
-      "title": "Assistant Manager (Customer Experience & Volunteer Programs)",
-      "company": "Gulf Coast Blood",
-      "location": "Gridiron, Harris County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5946991537?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Assistant Manager (Customer Experience & Volunteer Programs) Join our team of heroes! Are you seeking daily adventure while advancing your career? Look no further. JOB SUMMARY Join a mission-driven team dedicated to saving lives through exceptional donor experiences and meaningful community engagement. As the Assistant Manager, Customer Experience & Volunteer Programs, you will play a key role in shaping the donor journey while leading and growing a dynamic volunteer program. This position comb\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "b2cdbb165d58",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=DNO6ZyHV8RGRQOLR_vdAhg&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "c2d75e2b0a5f",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=-IFfbiHV8RGzkfY_QG7FnA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "81eb44a46933",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Birmingham, Jefferson County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947387601?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "f23ede8869dd",
-      "title": "Quality & Customer Experience Intern",
-      "company": "Emerson",
-      "location": "Round Rock, Williamson County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947056573?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "In this role, the intern will partner with Quality, Customer Support, Product Engineering, Lifecycle Services, and Business leaders to design customer surveys, analyze feedback, identify improvement opportunities, and develop executive dashboards that support data-driven decision-making. This position provides a unique opportunity to gain experience in customer experience management, quality systems, data analytics, and business process improvement while working on high-impact initiatives that \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "xm",
-        "insights"
-      ]
-    },
-    {
-      "id": "0ee915f9d2cb",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Fort Worth, Tarrant County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054970?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "4f9a92b9feb6",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Tarrytown, Travis County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054974?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "1f61114a67fe",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "San Antonio, Bexar County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054976?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "22eabc2f9995",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Highland Park, Dallas",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054973?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "9f63ed8a9905",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Roanoke, Denton County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054971?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "52094e1f629c",
-      "title": "Customer Experience Consultant",
-      "company": "Deloitte",
-      "location": "Old Sixth Ward, Houston",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947054968?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "0cccfb2f168d",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=6ncrdCHV8RGRQOLR_vdAhg&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "0ea91b453c4e",
-      "title": "Customer Experience Manager",
-      "company": "Habinteg",
-      "location": "UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5947154204?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Customer Experience Manager Responsible to: Executive Director of Customer Experience and Strategy Direct reports: Customer Engagement Officers x2, Customer ServicesResolution Officer x1 and Customer Services Team Lead x1. Customer Service Team responsibility: 11 colleagues Base: Chapman House, Leeds, BD11 1DR (With hybrid working) Salary: \u00a358,000 - \u00a360,000pa Lead customer experience, insight, complaints and tenant engagement across Habinteg. We are looking for an experienced Customer Experienc\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "7a7f685c0a33",
-      "title": "Client Experience Manager",
-      "company": "Elevation Recruitment Group",
-      "location": "Leicester, Leicestershire",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5947191955?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Client Experience Manager Leicester | Up to \u00a345,000 DOE | Permanent Ready to take the next step in your management career? Elevation Recruitment Group are partnered with a rapidly growing business to recruit a newly created Client Experience Manager. With ambitious growth plans, the business is investing in its people and operations and now needs a dedicated leader to bring its established Customer Support and Logistics teams together, drive performance and take the customer experience to the n\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "daedc1b5ed51",
-      "title": "Customer Insights Manager",
-      "company": "Mitsubishi Electric",
-      "location": "Hatfield, Hertfordshire",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5946750848?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Role summary: The Customer Insights Manager is responsible for developing a deep understanding of customer needs, behaviours, decision-making journeys and experiences across Mitsubishi Electric's target markets. By consolidating and interpreting customer insight from multiple sources, including customer feedback programmes, CRM systems, research studies, market data and stakeholder engagement, the role provides evidence-based recommendations that influence product strategy, proposition developm\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "2ec2893b20bd",
-      "title": "Customer Experience Leader (Contract 18 Months)",
-      "company": "Indigo Books & Music",
-      "location": "London, Middlesex",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5946960826?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job Description The Customer Experience Leader is the execution lead of all customer programs and results. This position role models and coaches to create a high-performance, customer-focused environment where employees build their capabilities, contribute to team success, and bring the Indigo brand to life through meaningful business outcomes. This is a contract role. KEY PERFORMANCE METRICS Net Promoter Score (NPS) Net sales and profitability Loyalty (plum and email acquisition) Promotional e\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "82f84fb1e4ec",
-      "title": "Customer Experience Leader",
-      "company": "Indigo Books & Music",
-      "location": "Brandon, South West",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5946960771?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job Description The Customer Experience Leader is the execution lead of all customer programs and results. This position role models and coaches to create a high-performance, customer-focused environment where employees build their capabilities, contribute to team success, and bring the Indigo brand to life through meaningful business outcomes. KEY PERFORMANCE METRICS Net Promoter Score (NPS) Net sales and profitability Loyalty (plum and email acquisition) Promotional execution Store engagement\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "22b472428467",
-      "title": "Senior Manager, People Analytics & HR Technology",
-      "company": "Aliaxis",
-      "location": "Oakville, Halton",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5947169761?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": " Senior Manager, People Analytics & HR TechnologyApply: CA - Oakville 3 - Office: Full time: Posted Today: R-5885212-Month Full-Time Contract | Oakville, ON or Montreal, QCIPEX is one of the North American leading providers of advanced plastic piping systems. Our mission is to shape a better tomorrow by connecting people with water and energy.We currently have an exciting opportunity as a Senior Manager, People Analytics & HR Technology. This role is based in our Oakville, Ontario or Montreal, \u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "79d6f1b79b68",
-      "title": "Senior Manager, People Analytics & HR Technology",
-      "company": "IPEX Management Inc.",
-      "location": "Oakville, Halton",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5947169502?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "12-Month Full-Time Contract | Oakville, ON or Montreal, QC IPEX is one of the North American leading providers of advanced plastic piping systems. Our mission is to shape a better tomorrow by connecting people with water and energy. We currently have an exciting opportunity as a Senior Manager, People Analytics & HR Technology. This role is based in our Oakville, Ontario or Montreal, Quebec office and reports to the Director, HR Operations. Do not miss the opportunity to join a diverse group of\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f70e53c2cd04",
-      "title": "Customer Experience Representative",
-      "company": "Young Living Essential Oils",
-      "location": "Highfield, Calgary",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5946725172?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "The Customer Experience Representative serves as the first point of contact for customers and Brand Partners, ensuring a seamless, welcoming, and knowledgeable experience across all touchpoints. Based in the Experience Centre, this role supports inquiries related to products, accounts, and orders through in-person interactions, phone, email, and chat. The ideal candidate is a proactive problem solver with strong interpersonal and organizational skills, committed to delivering exceptional servic\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "0912a97b4da6",
-      "title": "Team Lead, People Analytics",
-      "company": "BRP",
-      "location": "Montr\u00e9al, Qu\u00e9bec",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5947170367?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "The Team Lead, Data & Analytics leads a specialized team that transforms HR data into strategic insights, analytics products and recommendations that improve decision-making, workforce planning, employee experience and organizational performance. Reporting directly within the IT organization and working in a close functional partnership with HR, the incumbent operates at the intersection of technology, data and people priorities. The role establishes the HR analytics vision and roadmap, ensures\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "3e60b32bb5ad",
-      "title": "Pre-Sales & Customer Experience Coordinator",
-      "company": "Ezytrail Caravan",
-      "location": "Keysborough, Greater Dandenong",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5946849448?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "About us Ezytrail is a well-established Australian caravan business, celebrating 21 years in the industry, offering an extensive range of off-road, hybrid and on-road caravans through showroom locations across Australia. We are committed to helping customers find the right caravan for their lifestyle and delivering a professional experience from first enquiry through to showroom viewing, sales and ongoing customer support. As we continue to grow, we are looking for a proactive and customer-focu\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "fbdc1c1fafd5",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5946729260?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "54d17caae928",
-      "title": "Customer Experience Team Leader",
-      "company": "Yarra City Council",
-      "location": "Melbourne, Melbourne Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5946575047?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Customer Experience Team Leader \u2013 Yarra Leisure Band 6 starting from $97,222.14  Super  RDO Permanent - Full-time City of Yarra (supporting Richmond Recreation Centre, Fitzroy Pool & Collingwood Leisure Centre) About the Role Are you an energetic, customer-centric people leader who thrives in a fast-paced community environment? Yarra Leisure is seeking a motivated Customer Experience Team Leader to champion service excellence, member retention, and high front-of-house standards across our premi\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "cdd99ba85d24",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947015965?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Achieve more with Volt Volt is immediately hiring for Customer Experience Business Analyst in Fountain Vly, CA As a Customer Experience Business Analyst , you will: Engage with various client\u2019s business units including Customer Satisfaction Division, Aftersales Parts Ordering support to understand their needs and work collaboratively to identify and scope a solution to meet those needs. Engage with client\u2019s and other vendor partners to develop applications to meet the needs of the various busin\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "4380bf42b139",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=kDiE2PLV8RGcgPeEhuHaKA&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "1278f25cea10",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=kDiE2PLV8RGcgPeEhuHaKA&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "22e5dd7c88be",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=FFJk3fLV8RGGCOFuy44SDg&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "122d9b6e8c8c",
-      "title": "VP, Strategic Account & Program Management - CX, Operations Support",
-      "company": "ABM Industries",
-      "location": "Atlanta, Fulton County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5947517236?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-10-30",
-      "description": "Job-ID: 165582 Location: Atlanta, GA, United States; Cumming, GA, United States Workplace: On-site Schedule: Full time Posted: 2026-09-08 Job Category: Facilities Work Days: Full Time Days The Vice President, Strategic Account & Program Management (VP/SAM-PM) is the enterprise executive accountable for the strategy, governance, and performance of ABM's Strategic Account Management (SAM) Program, inclusive of the ABM Plus cross-selling program. Positioned within Client Experience and Operations \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "71da7fb8270d",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=GGed5fLV8RGzkfY_QG7FnA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "6f18d1cdcd48",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=emTVP87W8RGTubz_n9XXLQ&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "6a93e00690b0",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=emTVP87W8RGTubz_n9XXLQ&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "0c3cd4d8e817",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=jqumSs7W8RGezrHyR460Ag&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "bacd9cbe580c",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=djLUU87W8RGgYNUJWhMofw&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "622b2b719444",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=FANyLY3X8RGFWqjtYnx9Yg&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "83fea713f221",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=FANyLY3X8RGFWqjtYnx9Yg&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "57b2daeb6c1f",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=dCcgMo3X8RG-d7R47S4tPQ&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "6524e470634b",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=9OKIOI3X8RGccYoPu-e9eg&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "203e63b6a0e2",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=2rLgUo3X8RGUrtfdoZmYYA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "1d88568f7fc2",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=Fgvzd1fY8RGJ_6b8ms8fQA&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "c23f9eb109ea",
-      "title": "Customer Experience Business Analyst",
-      "company": "Volt",
-      "location": "Fountain Valley, Orange County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946572459?se=Fgvzd1fY8RGJ_6b8ms8fQA&utm_medium=api&utm_source=638f9cc6&v=27E95F7376F8F1B6096B9E92D1632303518ADA67",
-      "posted": "2026-10-30",
-      "description": "Engage business units and stakeholders to define customer experience and Customer Care needs, scope technical solutions, and coordinate application delivery with vendors and technical teams. Document requirements, assess project costs and ROI, support funding and procurement, review deliverables, and help investigate and resolve customer care system issues. Engage business units and clients to understand needs and scope customer experience solutions. Define project scope, objectives, and techni\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "d2ded2475c72",
-      "title": "Senior VoC (Voice of the Customer) Analyst",
-      "company": "Principal Financial Group",
-      "location": "Des Moines, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946827870?se=vkTffFfY8RG1BbAFnbpeog&utm_medium=api&utm_source=638f9cc6&v=24821FF43A668A7D52B5D041F460ED71AEFB7133",
-      "posted": "2026-10-30",
-      "description": "What You'll Do Do you have experience in Voice of the Customer (VoC) analysis and in leveraging customer feedback to provide strategic guidance that drives business growth through actionable insights? If so, consider joining Principal as a Senior VoC (Voice of the Customer) Analyst on the Customer Insights Activation Team. This role will provide strategic support in the development of customer experiences, as well as translation of the vision into tangible business goals and capabilities. You w\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "f5637af4e2cd",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=hNGThFfY8RGnmZbeCBV2fQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "fff1b615b1a1",
-      "title": "Customer Experience Analyst",
-      "company": "General Motors",
-      "location": "Warren, Macomb County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946883316?se=zuYi_CLZ8RGc8a2neiUOig&utm_medium=api&utm_source=638f9cc6&v=0B3160F468B085621587BDB0739B675CD2D143F5",
-      "posted": "2026-10-30",
-      "description": "Hybrid Warren, Michigan, United States of America Full time JR-202615711 Job Description The Customer Experience Analyst - OnStar Vehicle Insights / Telemetry API is responsible for ensuring the systems, APIs, and data flows that support connected vehicle services are functioning reliably and delivering a high-quality end-to-end customer experience. This role requires strong technical understanding of application, platform, API, and telemetry interactions across the connected services ecosystem\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "4c0d45557266",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=DmBoByPZ8RGYQvvt5rgOWQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c9676f98031a",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=EtGRIiPZ8RGYQvvt5rgOWQ&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "90eb4277e96f",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=Bt5Qh-nZ8RGMP-OFVJRgxQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "b413bfdf5336",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=9OfinenZ8RG9_rI_gGWLJA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "176832a1e4b9",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=mnarJ6ja8RGMj86c16zqBQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f15558b9beae",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=hFNRPaja8RGMj86c16zqBQ&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c2ab3b9066ea",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=VqoMunPb8RGui56b5e7cKg&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "b6f5a5fef2a8",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=Dv152HPb8RGD5Iv7NVeOtg&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "8f29a5057327",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=ItYcm1Lc8RGqdctuiOjDTg&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c339a93f4e60",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=OEtXslLc8RG9-b-A2d8A9w&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "82fc2b97831d",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=XFD6URPd8RGr3LKsiq0nrA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "281937625b14",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=DhIIbBPd8RG8-YP8SfJNyw&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "d361727608d1",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=BMS4Hdbd8RGXhdcCTZvjAw&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "96b8b2625bb8",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=3NI8RNbd8RGeuskmbvcnKA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "3b417ce275cb",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=jq_rH6je8RG0YM_V6uhNWg&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "9e2974ef3b4c",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=-qthPKje8RG-5eItnOLN_w&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "0383c5eb9756",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=IrpyqWvf8RGpB9Jr-p6ZNA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "a3bfb9e369ad",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=SvJS3Gvf8RG0NsbUZx0nZA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "11ebaa8c06f3",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=aF3flizg8RGNl561rfNY_A&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "ce4838822dbb",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=xqSZryzg8RGDtoxXJCvQRQ&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "5ec161926260",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=xlWYyPng8RGztpiTYVg_9g&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "67aa3c4f5cd8",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=muXF8Png8RG-OM-EW4yB6g&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "64c74b40665f",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=lAdRpc_h8RGw0b4I0aGXyw&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "0577492805bf",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=onhnus_h8RG8sd-yZPMVfA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "3d159cd70afd",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=jO50JJ3i8RGvetEb-95Ieg&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f4330a47af8f",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=LMRtR53i8RGvetEb-95Ieg&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "bf663e36a080",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=Kk3iKmPj8RGtFKWpaS2eNw&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "737bb7412e65",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=AM0gRmPj8RGtFKWpaS2eNw&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "376ffaeee843",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=djH9Wi3k8RGAyKNT8DACVA&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "41832a6a9bb6",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=ynqJdy3k8RGZwdpYgKCx6A&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "448c32e4c6e0",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=qCVGZvPk8RGuPayoyp3FzQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "71624233bece",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=XChYk_Pk8RGK1Jozpv_WtA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "acc227e1d895",
-      "title": "Associate Program Manager, Customer Experience",
-      "company": "Kikoff",
-      "location": "San Francisco, California",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5946749938?se=qMjmF7fl8RGB-bDIy5dDgQ&utm_medium=api&utm_source=638f9cc6&v=32099BF23B8040247D66B1C78518328F457569C9",
-      "posted": "2026-10-30",
-      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "234de5a8f078",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=AP9NMbfl8RGuPayoyp3FzQ&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "b17f33ea373a",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=yj7eS3_m8RGK1Jozpv_WtA&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "e3aa4ccd0d3e",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=ZI-cwWTn8RGLGZRDbbkrkw&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "69e72dec67c6",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=Nm3zzCno8RGtv9F-yvC5dQ&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "bc0966223010",
-      "title": "Director - Residential Living & Customer Experience",
-      "company": "Harrison McMillan",
-      "location": "Belair, Mitcham Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5946729260?se=llSAJvHo8RGCzaY2c7Xc0w&utm_medium=api&utm_source=638f9cc6&v=C33867051AD37EB61BD9B1961C6746ADC665C4D6",
-      "posted": "2026-10-30",
-      "description": "What if aged care was about living more, not slowing down? Your opportunity to lead the transformation of residential living. Lead a genuine commercial turnaround and operational transformation Reimagine residential aged care and empower people to live their best lives Inspire 350 people to deliver exceptional care and customer experiences What if ageing wasn't about slowing down, but about living more? More independence. More connection. More choice. More moments that matter. At Kalyra, they b\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
       ]
     }
   ]
