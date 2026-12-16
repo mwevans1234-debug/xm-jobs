@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T02:05:04Z",
-  "count": 1695,
+  "updated": "2026-12-16T16:52:10Z",
+  "count": 1734,
   "jobs": [
     {
       "id": "ebb6fb56217a",
@@ -45,6 +45,354 @@
       "country": "AU",
       "tags": [
         "other"
+      ]
+    },
+    {
+      "id": "4166bb9bfc47",
+      "title": "Customer Experience Manager - Schedule Journey (Hybrid)",
+      "company": "Baylor Scott & White Health",
+      "location": "Highland Park, Dallas",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006915951?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "About Us Here at Baylor Scott & White Health we promote the well-being of all individuals, families, and communities. Baylor Scott and White is the largest not-for-profit healthcare system in Texas that empowers you to live well. Our Core Values are:  We serve faithfully by doing what's right with a joyful heart.  We never settle by constantly striving for better.  We are in it together by supporting one another and those we serve.  We make an impact by taking initiative and delivering exceptio\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "bd4af3f7a304",
+      "title": "Director, Support Operations & Customer Experience",
+      "company": "Chowbus",
+      "location": "Chicago, Cook County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006181761?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "About Chowbus Chowbus is a leading Asian restaurant technology SaaS platform, with deep roots in the North American market for years. Currently, we stand as a pioneering enterprise in the North American Asian Restaurant SaaS sector. Driven by precise market positioning and efficient product services, our business has achieved doubled growth annually, covering over 30 core states and 100 key cities across the U.S., and partnering with more than 10,000 Asian restaurants. We build tech ecosystems \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "dce4ca91dd82",
+      "title": "Customer Experience Director",
+      "company": "Vaco LLC",
+      "location": "Vernon, Los Angeles County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006083291?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Director of Customer Experience A growing and stable food distribution company is looking for a strategic and hands-on Director of Customer Experience to lead and transform the customer journey across Customer Service, Sales Support, and Marketing. This newly created leadership position will be responsible for developing the structure, strategy, processes, technology, and team performance needed to create a best-in-class customer experience while supporting the company's continued growth. This \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "48059973cf90",
+      "title": "Director of Customer Experience",
+      "company": "Vaco LLC",
+      "location": "Vernon, Los Angeles County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006083218?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Director of Customer Experience Los Angeles, CA | Onsite Our client, a rapidly growing private equity-backed foodservice and produce distributor is seeking a strategic and transformational Director of Customer Experience to build and lead an enterprise-wide customer experience function. This newly created leadership role will oversee Customer Service, Sales Support, and Marketing while driving customer retention, revenue growth, technology adoption, and organizational alignment across the busin\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "64042d76176d",
+      "title": "Bilingual Absence Customer Experience Specialist",
+      "company": "ComPsych Corporation",
+      "location": "US",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006888110?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "ComPsych \u24c7 is the worldwide leader in organizational mental health, well-being, and absence management, dedicated to igniting human potential in workplaces across the globe. For over 40 years, we have combined the best in technology with unmatched human expertise to help individuals and their organizations thrive. Our GuidanceResources \u24c7 and AbsenceResources \u24c7 solutions deliver end-to-end mental health, well-being, work-life, health navigation, and absence support to more than 75,000 customers \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "1d2de2ecaa00",
+      "title": "Senior Manager, Dermatology Customer Insights",
+      "company": "Takeda",
+      "location": "US",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006589923?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "By clicking the \u201cApply\u201d button, I understand that my employment application process with Takeda will commence and that the information I provide in my application will be processed in line with Takeda\u2019s Privacy Notice and Terms of Use . I further attest that all information I submit in my employment application is true to the best of my knowledge. Job Description Join us on the USBU's Insights & Analytics team in our Kendall Square office! This position will serve as a strategic insights partne\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "b836d3894716",
+      "title": "Senior CX Program Manager",
+      "company": "Microsoft Corporation",
+      "location": "Redmond, King County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6006476747?se=kozOr3D58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=B10F0C4B6107E7EC29F4D19DD1E2BE81943D03A9",
+      "posted": "2026-12-16",
+      "description": "Overview Azure's growth depends on making the right capacity available at the right time-and you can help turn the world's most complex cloud infrastructure constraints into reliable customer outcomes. You will join the Azure Core Capacity Management team, where you will connect customer demand, regional intelligence, engineering priorities, and infrastructure supply to enable predictable growth across the United States and the global Azure fleet. You will work with engineering, planning, suppl\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "92ab1e7f846a",
+      "title": "Analyst, Workforce Insights and Analytics",
+      "company": "Carnival Cruise Line",
+      "location": "West Miami, Miami-Dade County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6006432018?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "The Analyst, Workforce Insights & Analytics will support the advancement of Global HR Analytics' shoreside workforce insights, dashboards, and data products. This role will partner with corporate and brand HR and business leaders to translate business questions into clear analysis, recommendations, and user-friendly Power BI dashboards. The analyst will steward key workforce metrics, use automation and AI tools to improve the speed and reliability of reporting, and contribute to workforce plann\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "e10e9a490dd5",
+      "title": "Customer Experience Executive",
+      "company": "Unity Resourcing Ltd",
+      "location": "Killinghall, Harrogate",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006911419?se=sn5XtXD58RGhY-4nzJM6HQ&utm_medium=api&utm_source=638f9cc6&v=28473B11A2208FC499711D8292B917DF04669570",
+      "posted": "2026-12-16",
+      "description": "Customer Experience Executive Location: Harrogate Salary: \u00a327,000  Bonuses Hours: Monday to Friday, Fully Office Based Benefits: Bonus scheme, additional company benefits Unity Resourcing is recruiting for a Customer Experience Executive to join a growing and well-established business based in Harrogate. This is a varied role combining customer service, account management and sales. You will be responsible for managing existing customer relationships, identifying opportunities to grow accounts \u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "6a1ac69d6905",
+      "title": "Associate Manager, BPE, Customer Experience COE",
+      "company": "Stryker",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006175263?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Work Flexibility: Hybrid Associate Manager, Business Process Excellence, Customer Experience COE Permanent position. Hybrid working. Position Summary The Associate Manager delivers transformational initiatives across regions, using process optimization and data analysis to strengthen capabilities and improve business outcomes in a specific business area. What you will do: Independently analyses end-to-end processes. Maps current state processes, identifies gaps and root causes, defines requirem\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "40fe04f145f3",
+      "title": "Director, Support Operations & Customer Experience",
+      "company": "Chowbus",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006716667?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "The ideal candidate has experience building support systems from scratch and implementing AI solutions in customer service operations. What you will do Design QA programs and training for complex restaurant technology products Own AI support stack and knowledge base structure Define KPIs and performance frameworks for support teams Manage BPO vendor relationships and service level agreements Turn customer feedback into product improvements and\u2026 Full job description and one-click apply on Keywor\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "b55850168f6a",
+      "title": "Lead- Employee Experience",
+      "company": "Canon",
+      "location": "Hillingdon, Uxbridge",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006172348?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Description Are you passionate about shaping the employee experience and building an inclusive culture? Canon EMEA is seeking an Employee Experience Lead to play a pivotal role in shaping and delivering a market-leading employee experience across our diverse EMEA region. This role is responsible for defining and driving the regional approach to Talent Management, Succession Planning, Performance Management, Career Development, Employee Listening and Diversity, Equity & Inclusion, ensuring our p\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "7d696c78df83",
+      "title": "Member Experience Specialist (Future Opportunities)",
+      "company": "OMERS",
+      "location": "Toronto, Ontario",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006201608?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Choose a workplace that empowers your impact. Join a global workplace where employees thrive. One that embraces diversity of thought, expertise and experience. A place where you can personalize your employee journey to be \u2014 and deliver \u2014 your best. We are a purpose-driven, dynamic and sustainable pension plan. An industry leading global investor with teams in Toronto to London, New York, Singapore, Sydney and other major cities across North America and Europe. We embody the values of our 665,00\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "3ea68d2ef90f",
+      "title": "Manager, Customer Experience",
+      "company": "TD Bank",
+      "location": "Regina region, Saskatchewan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006181828?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Work Location: Regina, Saskatchewan, Canada Hours: 18.75 Line of Business: Personal & Commercial Banking Pay Details: $31.81 - $44.90 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base \u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "2eafe9c0411a",
+      "title": "Manager, Customer Experience",
+      "company": "TD Bank",
+      "location": "Regina region, Saskatchewan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006119577?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Onsite Regina, Saskatchewan Part time R_1527389 Work Location: Regina, Saskatchewan, Canada Hours: 18.75 Line of Business: Personal & Commercial Banking Pay Details: $31.81 - $44.90 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range ove\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "46264c971cc5",
+      "title": "Lead, Online Customer Experience",
+      "company": "The Home Depot Canada",
+      "location": "East York, Toronto",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005998737?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Pay Range: $70,000 - $90,000 At The Home Depot Canada, we want you to feel valued and supported. The pay range you see represents base salary only. In addition, your total rewards may include: semi-annual bonuses tied to business performance; Deferred Profit-Sharing Program to assist with retirement savings; comprehensive paid benefits; a 15% discount on Home Depot stock purchases; and merit-based salary increases. We are committed to recognizing your efforts and supporting your growth with us.\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "4edd22f5de32",
+      "title": "Customer Experience Lead",
+      "company": "Laura",
+      "location": "Winnipeg region, Manitoba",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006194370?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "How will you support the team? As a Team Leader, you possess a passion for fashion and customer service. You will be part of a winning team that provides a unique and memorable shopping experience to every customer. You will be joining a Company focused on the development and career growth of its employees. Act as a stylist to build a personalized wardrobe to the customer. Develop and train the sales team on exemplary customer service, the promotion of different programs, product knowledge and \u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "46198d58ce45",
+      "title": "Customer Experience Lead",
+      "company": "Laura",
+      "location": "Regina region, Saskatchewan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006186383?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "How will you support the team? As a Team Leader, you possess a passion for fashion and customer service. You will be part of a winning team that provides a unique and memorable shopping experience to every customer. You will be joining a Company focused on the development and career growth of its employees. Act as a stylist to build a personalized wardrobe to the customer. Develop and train the sales team on exemplary customer service, the promotion of different programs, product knowledge and \u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "71355f1e4c6e",
+      "title": "Customer Experience Associate - 510 Burrad Street, Vancouver, BC(26.25Hours/Week)",
+      "company": "Scotiabank",
+      "location": "Greater Vancouver, British Columbia",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005975483?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Requisition ID: 282218 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "a97cc49572bd",
+      "title": "Customer Experience Associate - Wesleyville branch, NFLD (18.75 hours per week)",
+      "company": "Scotiabank",
+      "location": "Canada",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005975484?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Requisition ID: 281977 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "a9d840a16054",
+      "title": "Customer Experience Associate- Brandon Main Branch, MB",
+      "company": "Scotiabank",
+      "location": "Brandon, South West",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005975488?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Requisition ID: 282310 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "be249cec8b04",
+      "title": "Customer Experience Associate- Saskatoon CBC & Main Branch, Saskatoon, SK",
+      "company": "Scotiabank",
+      "location": "Saskatoon, Saskatchewan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005975482?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Requisition ID: 282346 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "7038ea56965b",
+      "title": "Advisor, People Analytics",
+      "company": "Alberta Health Services",
+      "location": "Canada",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6006201997?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-16",
+      "description": "Your Opportunity: Help Shape Workforce Decisions Across Alberta's Health System. The Advisor, People Analytics is an exciting opportunity for an analytical and consultative professional who is passionate about turning workforce data into meaningful insights. This is an opportunity to influence workforce decisions across one of Canada's largest and most complex healthcare systems, build specialized expertise in people analytics, and help leaders use data to address workforce challenges, improve \u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "ex",
+        "insights"
       ]
     },
     {
@@ -254,6 +602,36 @@
       "url": "https://www.adzuna.ca/details/6004734566?utm_medium=api&utm_source=638f9cc6",
       "posted": "2026-12-15",
       "description": "Requisition ID: 282132 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d4b2d2c90668",
+      "title": "CX Performance System Operations Lead",
+      "company": "Actalent",
+      "location": "South San Francisco, San Mateo County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6005022280?se=5GKStHD58RGWSOIyf3e7dw&utm_medium=api&utm_source=638f9cc6&v=CDB2F44313CE09E288B13E643F1E7F77D0555684",
+      "posted": "2026-12-15",
+      "description": "Job Title: CX Performance System Operations LeadJob Description The CX Performance System Operations Lead connects the Customer Experience (CX) strategy with shared IT, data, and digital engineering services to operationalize an enterprise-wide listening program. Operating in a highly matrixed environment, this role partners closely with CX Technical Product Owners and Data Product Owners to design, coordinate, and execute cross-functional workflows that bring the CX strategy to life. The posit\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d2f9aeb10b71",
+      "title": "Customer Experience Manager \u2013 HealthTech & Digital Campaigns",
+      "company": "Remote People",
+      "location": "Canada",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6005648857?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-15",
+      "description": "Location: Remote \u2013 Toronto, Montreal or Halifax, Canada Salary: $60,000\u2013$75,000 CAD annually  benefits Employment Type: Full-time, Permanent Vacancy Status: Existing vacancy Start Date: As soon as possible About the Opportunity We're hiring on behalf of one of our established HealthTech partners, an innovative Canadian digital platform connecting healthcare professionals, pharmaceutical organizations and life sciences partners. We are seeking a Customer Experience Manager to manage client relat\u2026",
       "source": "adzuna",
       "country": "CA",
       "tags": [
@@ -1585,6 +1963,22 @@
       ]
     },
     {
+      "id": "706a85f53ce5",
+      "title": "Director, Patient & Customer Experience",
+      "company": "Northwell Health",
+      "location": "Manhasset, Nassau County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6001226229?se=-iTKpHD58RGWSOIyf3e7dw&utm_medium=api&utm_source=638f9cc6&v=B1B912F42CAC9C9EB28AC4E71FC5D3282DF9E70F",
+      "posted": "2026-12-12",
+      "description": "Req Number 200653 Job Description Directs, plans, implements and evaluates the development and sustainment of patient, family and customer experience programs and initiatives. Collaborates with leadership team(s) to create the local patient and customer experience strategy utilizing core concepts of Patient Experience. Job Responsibility  Leads and role models organizational values and the Northwell Culture of C.A.R.E.  Maintains strong communication with patients, families, leaders, and team. \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "xm"
+      ]
+    },
+    {
       "id": "9e4e34465e89",
       "title": "Assistant Store Manager (Customer Experience) - Dan Murphy's Mitchelton",
       "company": "ALH Hotels",
@@ -2388,6 +2782,21 @@
       "location": "Waterloo, South East London",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/5997269093?se=Xp6HkPT48RGY49W9eHnAkg&utm_medium=api&utm_source=638f9cc6&v=8C94779F974D1B1401067EB87ACA2C881CC19A9F",
+      "posted": "2026-12-10",
+      "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d58603dd3b7f",
+      "title": "Delivery Advisor, Customer Experience Regimes, Data Analyst",
+      "company": "DFT Operator",
+      "location": "Waterloo, South East London",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997269093?se=MN77tXD58RGq1MQXagBqlg&utm_medium=api&utm_source=638f9cc6&v=8C94779F974D1B1401067EB87ACA2C881CC19A9F",
       "posted": "2026-12-10",
       "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
       "source": "adzuna",
@@ -3243,6 +3652,22 @@
       ]
     },
     {
+      "id": "a72e1ec3ed36",
+      "title": "People Insights Visier Platform Manager",
+      "company": "Conexess Group, LLC",
+      "location": "Grand Central, Manhattan",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5996234060?se=sF1wq3D58RGWSOIyf3e7dw&utm_medium=api&utm_source=638f9cc6&v=47775A4EF98DA506316AD295F2B3E7F0737045ED",
+      "posted": "2026-12-09",
+      "description": "Job description & Roles and responsibilities The People Insights team turns workforce data into clear, actionable insights that help leaders make better decisions about talent, performance, and organizational health. We combine analytics, reporting, and people science, using established platforms and governance, to diagnose issues, predict trends, measure outcomes, and drive adoption of data driven solutions across People & Operations. The Visier Platform Manager is responsible, in partnership \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
       "id": "5ef44fabc451",
       "title": "Customer Experience Workforce Planning Analyst",
       "company": "Casella Waste Systems, Inc.",
@@ -3650,6 +4075,22 @@
       "location": "Dearborn, Wayne County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5994609898?se=AtLeYfT48RGNl7DnYvKVwQ&utm_medium=api&utm_source=638f9cc6&v=05089935B33FAB34C25D18E48B8054E0BD4BDE50",
+      "posted": "2026-12-08",
+      "description": "As part of the People Analytics & Planning team, the role of Senior Director Employee Experience Analytics will be responsible globally for leading the strategy, design, delivery, and analytics of our employee listening programs. The current survey portfolio includes full census surveys of our global salaried and production employees, lifecycle surveys, always-on-pulse surveys, and various periodic and ad-hoc surveys. We are also deploying technologies such as generative AI to better summarize \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "0bc5be601ff2",
+      "title": "Sr. Director, Employee Experience Analytics",
+      "company": "Ford Motor Company",
+      "location": "Dearborn, Wayne County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5994609898?se=PqQDqHD58RGhY-4nzJM6HQ&utm_medium=api&utm_source=638f9cc6&v=05089935B33FAB34C25D18E48B8054E0BD4BDE50",
       "posted": "2026-12-08",
       "description": "As part of the People Analytics & Planning team, the role of Senior Director Employee Experience Analytics will be responsible globally for leading the strategy, design, delivery, and analytics of our employee listening programs. The current survey portfolio includes full census surveys of our global salaried and production employees, lifecycle surveys, always-on-pulse surveys, and various periodic and ad-hoc surveys. We are also deploying technologies such as generative AI to better summarize \u2026",
       "source": "adzuna",
@@ -7105,6 +7546,21 @@
       ]
     },
     {
+      "id": "4919d382f8e5",
+      "title": "Principal CX Program Manager",
+      "company": "Microsoft Corporation",
+      "location": "Redmond, King County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5991176047?se=kozOr3D58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=5DDAD218801D40253246000182209BD34B609017",
+      "posted": "2026-12-05",
+      "description": "Overview Are you a customer-obsessed, AI-curious problem-solver who thrives in an inclusive, collaborative global team? Join Engineering Operations (EngOps) - the organization driving operational excellence across the Microsoft Cloud to strengthen quality, reliability, security, and customer trust. As part of EngOps, you'll design solutions that prevent issues before they happen, embed AI-powered automation, and turn signals into actions that deliver measurable customer impact. Our culture of e\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
       "id": "1c35ad4f6b91",
       "title": "Manager, Customer Experience - Mid Market",
       "company": "Navex",
@@ -7925,6 +8381,22 @@
       "location": "Guadalupe, Maricopa County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5989598531?se=AtLeYfT48RGNl7DnYvKVwQ&utm_medium=api&utm_source=638f9cc6&v=598EC5BFF0FD3D2E88F40E6060422F12438953A8",
+      "posted": "2026-12-04",
+      "description": "Tempe, Arizona, United States Of America Full time JR-025234 Who We Are: At Avnet, relationships matter. We are a global, FORTUNE \u00ae 500 technology distributor and solutions company that delivers design, supply chain and logistics expertise to customers at every stage of a product's lifecycle. Our employees have a front row seat to the latest innovations shaping the world we live in and the future we share. We're driven to help our customers around the world succeed and we do so by earning the t\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "140af33721c8",
+      "title": "Director, HRIS and People Analytics",
+      "company": "Avnet",
+      "location": "Guadalupe, Maricopa County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5989598531?se=PqQDqHD58RGhY-4nzJM6HQ&utm_medium=api&utm_source=638f9cc6&v=598EC5BFF0FD3D2E88F40E6060422F12438953A8",
       "posted": "2026-12-04",
       "description": "Tempe, Arizona, United States Of America Full time JR-025234 Who We Are: At Avnet, relationships matter. We are a global, FORTUNE \u00ae 500 technology distributor and solutions company that delivers design, supply chain and logistics expertise to customers at every stage of a product's lifecycle. Our employees have a front row seat to the latest innovations shaping the world we live in and the future we share. We're driven to help our customers around the world succeed and we do so by earning the t\u2026",
       "source": "adzuna",
@@ -9780,6 +10252,22 @@
       "location": "Northallerton, North Yorkshire",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/5986667521?se=uNuAm_T48RGY49W9eHnAkg&utm_medium=api&utm_source=638f9cc6&v=3A78E777DCE32B38C4C04ADCD262A27F42659EBA",
+      "posted": "2026-12-02",
+      "description": "Customer Experience Manager Customer Experience Manager (Contact Centre & Customer Insights) Northallerton The Role We're looking for a Customer Experience Manager to join our Customer Experience and Insight team and manage our Customer Contact Centre. You'll lead an excellent customer experience across all access channels, ensuring customers receive a responsive, high-quality and seamless service whenever they contact Broadacres. What You'll Do Reporting to the Assistant Director of Customer a\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "f1ddc257cf17",
+      "title": "Customer Experience Manager",
+      "company": "Broadacres Housing Association",
+      "location": "Northallerton, North Yorkshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986667521?se=Knakt3D58RGq1MQXagBqlg&utm_medium=api&utm_source=638f9cc6&v=3A78E777DCE32B38C4C04ADCD262A27F42659EBA",
       "posted": "2026-12-02",
       "description": "Customer Experience Manager Customer Experience Manager (Contact Centre & Customer Insights) Northallerton The Role We're looking for a Customer Experience Manager to join our Customer Experience and Insight team and manage our Customer Contact Centre. You'll lead an excellent customer experience across all access channels, ensuring customers receive a responsive, high-quality and seamless service whenever they contact Broadacres. What You'll Do Reporting to the Assistant Director of Customer a\u2026",
       "source": "adzuna",
@@ -17899,6 +18387,37 @@
       ]
     },
     {
+      "id": "cfb23ac563dd",
+      "title": "Director, Customer Insights and Engagement - Neuroscience",
+      "company": "Bristol Myers Squibb",
+      "location": "Princeton, Mercer County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5975059740?se=0kltqnD58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=6814E7227B09E624985A4D46B21F25BD31BE563A",
+      "posted": "2026-11-22",
+      "description": "At Bristol Myers Squibb, our employees often ask, \"Who are you working for?\"-a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the li\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "5cf55502f711",
+      "title": "Associate Program Manager, Customer Experience",
+      "company": "Kikoff",
+      "location": "San Francisco, California",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5974813845?se=kozOr3D58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=5C311DF5C15E2F4E7E5D2A3EACDC994B925BC2B9",
+      "posted": "2026-11-22",
+      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
       "id": "3ec47e896534",
       "title": "Manager, Charging & Energy Services - CX Home Power",
       "company": "Ford Motor Company",
@@ -22626,6 +23145,53 @@
       ]
     },
     {
+      "id": "29b63a6656a6",
+      "title": "Senior Director, Employee Experience Delivery and Operational Governance",
+      "company": "Oracle",
+      "location": "Nashville, Davidson County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5971688338?se=PqQDqHD58RGhY-4nzJM6HQ&utm_medium=api&utm_source=638f9cc6&v=281D1F6189B48E58D852ABEE614864AC52DF6466",
+      "posted": "2026-11-19",
+      "description": "Job Description About the business Our vision is for Oracle employees to have a frictionless experience with the systems they use every day. Employees should find what they need easily and complete tasks quickly and reliably, with systems that work seamlessly together and provide useful AI assistance. We connect systems, process and policy to remove confusing steps, repeated work and delays, and measure whether changes improve everyday tasks for employees. About the role Hire and lead the Emplo\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "5c9e23adccc7",
+      "title": "Product Director - Personalization & Customer Insights",
+      "company": "JPMorgan Chase",
+      "location": "Grand Central, Manhattan",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5971701878?se=0kltqnD58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=70B0EEEF9F84C6FB3088780BE93267F5EEAAF931",
+      "posted": "2026-11-19",
+      "description": "Product Director - Personalization & Customer Insights New York, NY, United States and 1 more Job Information  Job Identification 210805670  Job Category Product Management  Business Unit Consumer & Community Banking  Posting Date 12/01/2026, 02:14 PM  Locations 450 W 33rd St, New York, NY, 10001, US2100 El Camino Real, Palo Alto, CA, 94306, US  Job Schedule Full time  Job Shift Day  Base Pay/Salary New York, NY $152,000.00-$285,000.00; Palo Alto, CA $180,500.00-$285,000.00 Job Description Desc\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "74dfdbafe971",
+      "title": "Product Director - Personalization & Customer Insights",
+      "company": "JPMorgan Chase",
+      "location": "Palo Alto, Santa Clara County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5971599907?se=0kltqnD58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=F84CC9458D406402201F3BDE0431AA88C0C12149",
+      "posted": "2026-11-19",
+      "description": "Product Director - Personalization & Customer Insights New York, NY, United States and 1 more Job Information  Job Identification 210805670  Job Category Product Management  Business Unit Consumer & Community Banking  Posting Date 12/01/2026, 02:14 PM  Locations 450 W 33rd St, New York, NY, 10001, US2100 El Camino Real, Palo Alto, CA, 94306, US  Job Schedule Full time  Job Shift Day  Base Pay/Salary New York, NY $152,000.00-$285,000.00; Palo Alto, CA $180,500.00-$285,000.00 Job Description Desc\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
       "id": "b6aee70be133",
       "title": "Customer Experience Manager",
       "company": "Five Below",
@@ -24453,6 +25019,37 @@
       "location": "Atlanta, Fulton County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5970359312?se=TgcUZfT48RGasIjh1W7pVw&utm_medium=api&utm_source=638f9cc6&v=312279E31AC671AB4F46D2A9B78257810663A767",
+      "posted": "2026-11-18",
+      "description": "Description Employment-based non-immigrant visa sponsorship and/or assistance is not offered for this specific job opportunity. We will only consider candidates who are currently authorized to work in the United States and who will not require sponsorship now or in the future. Please note: student visas, CPT, OPT, H-1B, TN, and other temporary work authorizations are considered restricted forms of employment eligibility. Once these expire, the candidate must be able to present another valid for\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "0d41465fb8ef",
+      "title": "Product Director \u2013 Personalization & Customer Insights",
+      "company": "JPMorganChase",
+      "location": "New York, US",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5970372933?se=0kltqnD58RGce7OvjEtqgA&utm_medium=api&utm_source=638f9cc6&v=19EE7B1AAB0AE7C080434F46DF84101ED0B6A587",
+      "posted": "2026-11-18",
+      "description": "Description Description You lead by building: teams, products, and the strategy that connects them. Join us to shape how the bank turns customer data into intelligence people can act on, and to grow the product leaders who make it real. As a Product Director in Personalization & Customer Insights (Intelligence) team, you own the product vision and strategy for a portfolio of AI-powered intelligence and recommendation products, and you lead the product managers who deliver it. You set direction,\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "0369a9aecd47",
+      "title": "Early Careers: Employee Experience Internship - Atlanta - Summer 2027",
+      "company": "WTW",
+      "location": "Atlanta, Fulton County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5970359312?se=SnzqqnD58RGhY-4nzJM6HQ&utm_medium=api&utm_source=638f9cc6&v=312279E31AC671AB4F46D2A9B78257810663A767",
       "posted": "2026-11-18",
       "description": "Description Employment-based non-immigrant visa sponsorship and/or assistance is not offered for this specific job opportunity. We will only consider candidates who are currently authorized to work in the United States and who will not require sponsorship now or in the future. Please note: student visas, CPT, OPT, H-1B, TN, and other temporary work authorizations are considered restricted forms of employment eligibility. Once these expire, the candidate must be able to present another valid for\u2026",
       "source": "adzuna",
