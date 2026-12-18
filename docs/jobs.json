@@ -1,7 +1,402 @@
 {
-  "updated": "2026-12-17T12:39:15Z",
-  "count": 1712,
+  "updated": "2026-12-18T12:13:16Z",
+  "count": 1717,
   "jobs": [
+    {
+      "id": "403c08306023",
+      "title": "Customer Experience Manager (CXM)",
+      "company": "NewGen Technologies",
+      "location": "Herndon, Fairfax County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009599800?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "The Customer Experience Manager supports Federal Government clients as a functional consultant specializing in SAP Concur. This role partners with cross-functional teams to deliver high-quality agency support before and after go-live. Responsibilities include leading functional consulting activities such as requirements gathering, configuration, testing, and integration support in an Agile environment. The role translate agency needs into compliant travel and expense solutions, facilitates work\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "970f90aca4e3",
+      "title": "Customer Experience Senior Manager, Strategy, Growth, and Transformation",
+      "company": "Deloitte",
+      "location": "Seattle, King County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009588958?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Position Summary Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, op\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "38bf38890479",
+      "title": "CX Customer Experience Research Analyst",
+      "company": "GM",
+      "location": "Warren, Macomb County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009574121?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Job Description Hybrid: This role is categorized as hybrid. This means the successful candidate is expected to report to Warren, MI three times per week, at minimum or other frequency dictated by the business. The Role Global Customer Research (GCR) is seeking a CX Customer Experience Research Analyst to turn customer feedback into clear, actionable direction for improving the customer experience. This role plans and delivers research, connects findings across multiple customer touchpoints and \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "ba9399672708",
+      "title": "Customer Experience Operations Lead",
+      "company": "EmblemHealth Career",
+      "location": "New York City, New York",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009453766?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Strategic Customer Experience Advisor | Core Operations What if you could transform everyday service challenges into better experiences for thousands of members? Every interaction matters. From a member trying to understand a claim to someone navigating enrollment or resolving a billing concern, the experience we create can make all the difference. We're looking for a Strategic Customer Experience Advisor who sees beyond individual service issues to uncover opportunities for meaningful, lasting\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "ffda71897248",
+      "title": "Customer Experience Lead",
+      "company": "Allied Fire Protection",
+      "location": "Pearland, Brazoria County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009431038?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Customer Experience Lead JOB DESCRIPTION Position Summary: The Customer Focus Lead oversees the Call Representatives (front desk administrators) at every Allied Fire Protection office and makes sure every incoming and outgoing call meets our customer service standards. This role owns day-to-day Call Services: the call KPIs and dashboard, daily call data review, same-day callbacks on missed calls, and follow-up on after-hours messages. It is a business-hours role supporting offices in the Centra\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d008fc7a1b7c",
+      "title": "Senior Product Manager, AI-Native Customer Insights & Feedback",
+      "company": "Salesforce",
+      "location": "San Francisco, California",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009566690?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Product Job Details About Salesforce Salesforce is the 1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword \u2014 it\u2019s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "7be23eb450b6",
+      "title": "Customer Experience Representative",
+      "company": "Region 4 Education Service Center",
+      "location": "Houston, Harris County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009575731?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Classification: Support Staff Exemption Status/Test: Non-exempt Job Grade: 4 Department: Customer Experience Reports To: Supervisor, Customer Experience Job Goal: To deliver exceptional service and support by actively listening to customer needs, resolving inquiries efficiently, and ensuring a positive, personalized experience that builds trust and promotes loyalty\u2014while aligning with the organization\u2019s values, service standards, and performance goals. Qualifications: Education: High school dip\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "b99240f1a2bd",
+      "title": "Manager, Employee Experience Strategy & Design",
+      "company": "Beth Israel Lahey Health",
+      "location": "US",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009292363?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "When you join the growing BILH team, you're not just taking a job, you\u2019re making a difference in people\u2019s lives. The Manager, Employee Experience Strategy & Design leads employee listening and experience programs across Beth Israel Lahey Health (BILH). The role turns employee feedback into practical improvements, strengthens leader action planning, and connects employee experience with patient experience, safety and workforce outcomes. Working with HR, clinical and operational partners, the Man\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "xm"
+      ]
+    },
+    {
+      "id": "3af16f9017b8",
+      "title": "Talent Manager - Employee Experience",
+      "company": "Rehlko",
+      "location": "Glendale, Milwaukee County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009190183?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Why Work at Rehlko Our work is guided by our purpose: creating an energy-resilient world for a better future. This purpose embodies the legacy we bring, with more than 100 years as the global leader in energy resilience, delivering solutions critical to sustain and improve life. Our teams have the opportunity to provide a critical resource \u2013 energy \u2013 that ensures safety, security, and independence for people around the world. Our team members are focused on pushing boundaries, continuing to inn\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "7886d13b7fe2",
+      "title": "Broker Experience Manager",
+      "company": "Ageas",
+      "location": "Liverpool Street, Central London",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009510085?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Job Title : Broker Experience Manager Target Start Date: ASAP Contract Type: Permanent, Full Time Salary Range: \u00a360000.00 - \u00a390000.00 Location: Hybrid Closing Date for applications: 15th January 2027 Broker Experience Manager: Are you passionate about creating exceptional customer and partner experiences? Do you enjoy turning insight into action, influencing business strategy and driving meaningful improvements? At Ageas, we're committed to delivering outstanding experiences for our broker part\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "03fc782c25b3",
+      "title": "Delivery Advisor, Customer Experience Regimes, Data Analyst",
+      "company": "DFT Operator",
+      "location": "Waterloo, South East London",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009507174?se=KB4xE9z68RGb25bEDP8J_g&utm_medium=api&utm_source=638f9cc6&v=58A012042DD3FEF10945DD8A83B6C7A4FAD931E6",
+      "posted": "2026-12-18",
+      "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "29b507cf4bbd",
+      "title": "Senior Manager, Customer Experience - Training & Quality Assurance",
+      "company": "Stryker",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009504904?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Work Flexibility: Hybrid or Onsite Senior Manager, Customer Experience Training & Quality Assurance 18 month FTC. Hybrid Working. Position Summary The Senior Manager develops and delivers customer service training and quality assurance programs across Europe, equipping colleagues with the skills to deliver exceptional service and driving continuous improvement of the customer experience. What you will do: Create and implement the Customer Experience Training & QA framework, curriculum and conte\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "9b9ac4ab04d2",
+      "title": "Sr Product Manager, EU Customer Experience Improvement",
+      "company": "Amazon UK Services Ltd.",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009338038?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Amazon Customer Service (CS) is a large and global organization, obsessed with taking care of our customers and delivering reliably fast, convenient, and helpful support when they need it. Whether customers interact with our self-serve solutions or CS Associates, we work hard to make sure they have a delightful experience with us, each and every time. We are looking for a customer-obsessed product leader to join us in the EU Customer Experience Improvement org within Customer Service. You will \u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "bd414b22a132",
+      "title": "Senior Manager, Customer Experience - Training & Quality Assurance",
+      "company": "Stryker",
+      "location": "Newbury, West Berkshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009105691?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Senior Manager, Customer Experience Training & Quality Assurance 18 month FTC. Hybrid Working. Position Summary The Senior Manager develops and delivers customer service training and quality assurance programs across Europe, equipping colleagues with the skills to deliver exceptional service and driving continuous improvement of the customer experience. What you will do:  Create and implement the Customer Experience Training & QA framework, curriculum and content, aligned with the European stra\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "14ea540e2ada",
+      "title": "Principal Product Manager, EU Customer Experience Improvement",
+      "company": "Amazon",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009096710?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Description What if we could eliminate the reasons customers need to contact Amazon Customer Service in the first place? The EU Customer Experience Improvement (CXI) organisation is responsible for identifying and eliminating customer friction across Amazon's European stores. We use our proximity to customers, data and technology to understand where experiences break, why they break, and what Amazon needs to build or change to prevent them from recurring. We are looking for a Principal Product \u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d0de2c997295",
+      "title": "Lead Product Manager, New Customer Experience",
+      "company": "LawnStarter",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009071704?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Remote position working with engineering, design, and data teams to rethink the first service experience as AI-native. What you will do Own the vision for the first service experience and create a plan to achieve it Oversee the home page and marketing site for first impressions Manage signup and booking flows across all three brands Analyze funnel data to understand customer behavior Design the quote, service selection, and scheduling process\u2026 Full job description and one-click apply on Keyword\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "620376c8f3eb",
+      "title": "Delivery Advisor, Customer Experience Regimes, Data Analyst",
+      "company": "DFT Operator",
+      "location": "Waterloo, South East London",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009507174?se=ehkBFNz68RGAEf1lvMywyA&utm_medium=api&utm_source=638f9cc6&v=58A012042DD3FEF10945DD8A83B6C7A4FAD931E6",
+      "posted": "2026-12-18",
+      "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "c4e2bf5d18b7",
+      "title": "Customer Experience and Process Improvement Analyst",
+      "company": "Hydro Ottawa",
+      "location": "Ottawa, Ottawa region",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009555604?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Please Note: If you are a current Hydro Ottawa employee with access to Workday, apply to this job via the Workday application. At Hydro Ottawa, we empower the lives of the people in the communities we serve. As the electricity distributor to the Nation\u2019s Capital, our work powers all the essential activities that make up our lives - at home, at work and at play. And as Ontario\u2019s largest municipally-owned producer of green power, we are leading the way to a greener tomorrow. We are looking for tr\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "6d6e2cfb5e30",
+      "title": "Strategy Director, Retail & CX (Ford)",
+      "company": "VML Canada",
+      "location": "Toronto, Ontario",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009547451?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Who We Are VML, part of WPP, is a leading creative company that combines brand experience, customer experience, and commerce, creating connected brands to drive growth. VML is celebrated for its innovative and human first, award-winning work for blue chip client partners including AstraZeneca, Colgate-Palmolive, Dell, Ford, Microsoft, Nestl\u00e9, The Coca-Cola Company, and Wendy's. The agency is recognized by the Forrester Wave\u2122 Reports, as a Leader among Marketing Creative and Content Service Prov\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "b71b98564d59",
+      "title": "Customer Experience Lead",
+      "company": "Laura",
+      "location": "Rocky View, Calgary region",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009545059?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "How will you support the team? As a Team Leader, you possess a passion for fashion and customer service. You will be part of a winning team that provides a unique and memorable shopping experience to every customer. You will be joining a Company focused on the development and career growth of its employees. Act as a stylist to build a personalized wardrobe to the customer. Develop and train the sales team on exemplary customer service, the promotion of different programs, product knowledge and \u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "cde0f62bda72",
+      "title": "Customer Experience Associate- Nelson Road, Saskatoon Saskatchewan (18.75hrs/Week)",
+      "company": "Scotiabank",
+      "location": "Saskatoon, Saskatchewan",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009295879?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Requisition ID: 282124 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "bbd4a9cb0c37",
+      "title": "Customer Experience Associate - Oromocto, NB (15 Hours / Week)",
+      "company": "Scotiabank",
+      "location": "Oromocto, Sunbury",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009295884?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Requisition ID: 282564 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "171968f7ae09",
+      "title": "Senior Advisor, People Analytics",
+      "company": "Alberta Health Services",
+      "location": "Canada",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009559219?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Your Opportunity: Help Shape Workforce Decisions Across Alberta's Health System. The Senior Advisor, People Analytics is an exciting opportunity for an experienced analytics professional who is passionate about turning workforce data into meaningful insights and recommendations. This role combines advanced analytics, strategic consulting, and stakeholder engagement. You will lead complex workforce analyses, forecasting, benchmarking, and performance measurement initiatives that inform workforce\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "00ddb1be409c",
+      "title": "Customer Experience Leader",
+      "company": "O\u2019Brien",
+      "location": "Virginia, Brisbane",
+      "remote": false,
+      "url": "https://www.adzuna.com.au/details/6008583857?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "Are you wanting to work for an organisation that values their people, invests in communities and has a commitment to our environment? Do you share a passion for maintaining a continual focus on Making a Difference with Real Care to customers and employees? If this sounds like you, then we have your next opportunity.  Full Time | Monday\u2013Friday  Occasional Saturdays (Overtime Paid) Monthly Pay | Career Growth | Supportive Team Grow your leadership skills with Australia\u2019s leading glass specialist!\u2026",
+      "source": "adzuna",
+      "country": "AU",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "0ec46e02d7b7",
+      "title": "Customer Experience Representative - Casual (Internal Only)",
+      "company": "Cdc Nsw",
+      "location": "Seven Hills, Blacktown Area",
+      "remote": false,
+      "url": "https://www.adzuna.com.au/details/6008790702?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "The Role: Do you have exceptional attention to detail and thrive on working in a fast-paced environment? Is excellence in customer service important to you? We are looking for a dynamic Customer Service Representative to join the team at our Operations & Customer Centre in Seven Hills. This role will administer our customer feedback and complaints management systems and processes. As a first point of contact, Customer Service Representative will provide CDC\u2019s customers with a positive experienc\u2026",
+      "source": "adzuna",
+      "country": "AU",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "e068e98326a1",
+      "title": "Customer Experience Representative - Casual (Internal Only)",
+      "company": "Cdc Nsw",
+      "location": "Lalor Park, Blacktown Area",
+      "remote": false,
+      "url": "https://www.adzuna.com.au/details/6008602124?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-18",
+      "description": "The Role: Do you have exceptional attention to detail and thrive on working in a fast-paced environment? Is excellence in customer service important to you? We are looking for a dynamic Customer Service Representative to join the team at our Operations & Customer Centre in Seven Hills. This role will administer our customer feedback and complaints management systems and processes. As a first point of contact, Customer Service Representative will provide CDC\u2019s customers with a positive experienc\u2026",
+      "source": "adzuna",
+      "country": "AU",
+      "tags": [
+        "cx"
+      ]
+    },
     {
       "id": "2a1906d82bd4",
       "title": "Member Experience Manager",
@@ -289,6 +684,287 @@
       "country": "CA",
       "tags": [
         "other"
+      ]
+    },
+    {
+      "id": "ccbf3e5e29d5",
+      "title": "Senior Analyst - Customer Experience and Reporting",
+      "company": "CVS Health",
+      "location": "US",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6008580274?se=2ikbAtz68RGAEf1lvMywyA&utm_medium=api&utm_source=638f9cc6&v=35E76A6AEDBACED869A62EF4BDD835FC182BF06C",
+      "posted": "2026-12-17",
+      "description": "We're reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you'll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger - helping to simplify health care one person, one family and one community at a time. Position Summary CVS Health is on a journey to become the most consumer\u2011centric health company, deliveri\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "284d3e1e9e6b",
+      "title": "Talent & Employee Experience Director",
+      "company": "MFA Oil",
+      "location": "Columbia, Boone County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008386598?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Overview The Talent and Employee Experience Director provides leadership and day-to-day oversight for key Human Resources functions including recruiting, learning and development, employee relations, leave management and culture. This position partners with business leaders to support an employee experience that aligns with our culture and enhances organizational effectiveness. The Director leads assigned HR teams, strengthens related HR processes, and develops scalable programs, providing mana\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "e14a7ec734ff",
+      "title": "Senior Manager, Customer Experience/Vision Care",
+      "company": "Johnson and Johnson",
+      "location": "Jacksonville, Duval County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009027562?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.Learn more a\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "5823930b9b2b",
+      "title": "Senior Manager, Customer Experience/Vision Care",
+      "company": "J&J Family of Companies",
+      "location": "Jacksonville, Duval County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008305647?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "d4365655509c",
+      "title": "Senior Manager, Customer Experience/Vision Care",
+      "company": "Johnson & Johnson",
+      "location": "Jacksonville, Duval County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008187568?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "2027a7836a6d",
+      "title": "Assistant Manager, People Insights & Strategy",
+      "company": "Richemont",
+      "location": "New York City, New York",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008497783?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Richemont, one of the world leaders in the luxury sector, has various Houses specializing in jewelry, watches and high-end accessories. Each Maison proudly embodies a tradition of style, quality and craftsmanship and Richemont strives to preserve the heritage and identity specific to each of them. At the same time, we are committed to innovating and designing new products in line with the values \u200b\u200bof our Houses, through a process of permanent creativity. At Richemont Americas, we aspire to refl\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "0bc2573f4243",
+      "title": "Customer Experience Guide",
+      "company": "Embarc",
+      "location": "Hilltop Mall, Contra Costa County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009097976?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Job Description: Customer Experience Guide Base hourly pay for this position is $18.50 . Company wide, team members average approximately $7.68 per hour in tips. Tips are not guaranteed and may vary based on shift, business levels, and seasonality. Embarc seeks an enthusiastic, knowledgeable, and community-minded Customer Experience Guide to join our cannabis retail team. Embarc is an emerging cannabis retailer passionate about our community, customers, and people. If you are excited about crea\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "e209b912690d",
+      "title": "Manager - People Analytics & Workforce Intelligence",
+      "company": "United Airlines",
+      "location": "Illinois Medical District, Chicago",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008381698?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Achieving our goals starts with supporting yours. Grow your career, access top-tier health and wellness benefits, build lasting connections with your team and our customers, and travel the world using our extensive route network. Come join us to create what's next. Let's define tomorrow, together. Job Description Summary Minimum qualifications:  Bachelor's degree in quantitative field (statistics, data science, computer science, engineering, business analytics, information systems, aviation man\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "6481d089689c",
+      "title": "Technical Delivery Senior Consultant, Qualtrics (CX / XM)",
+      "company": "Deloitte",
+      "location": "Gilbert, Maricopa County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009027717?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "xm",
+        "insights"
+      ]
+    },
+    {
+      "id": "4049c3dbb75b",
+      "title": "Technical Delivery Consultant, Customer Experience",
+      "company": "Deloitte",
+      "location": "Gilbert, Maricopa County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009027728?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "6bd20e2fd073",
+      "title": "Qualtrics Analytics and Insights Engineer III (CX / XM)",
+      "company": "Deloitte",
+      "location": "Hartford, Hartford County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6009027677?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "xm",
+        "insights"
+      ]
+    },
+    {
+      "id": "1511c03b41c3",
+      "title": "Technical Delivery Consultant, Customer Experience",
+      "company": "Deloitte",
+      "location": "Old Sixth Ward, Houston",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008588324?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "60e6c68e54ab",
+      "title": "Technical Delivery Consultant, Customer Experience",
+      "company": "Deloitte",
+      "location": "Highland Park, Dallas",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6008588323?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Our Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creative\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "c7196c1eb16b",
+      "title": "Senior Customer Experience Manager",
+      "company": "Outbrain",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6008896691?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "We are Teads Outbrain Inc. (Nasdaq: OB) and Teads S.A. combined on February 3 and are operating under the new Teads brand. The new Teads is the omnichannel outcomes platform for the open internet, driving full-funnel results for marketers across premium media. With a focus on meaningful business outcomes, the combined company ensures value is driven with every media dollar by leveraging predictive AI technology to connect quality media, beautiful brand creative, and context-driven addressabilit\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "5c1fea0cc083",
+      "title": "Senior Manager, Customer Insights",
+      "company": "Amex",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6008051129?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Amex GBT is a place where colleagues find inspiration in travel as a force for good and \u2013 through their work \u2013 can make an impact on our industry. We\u2019re here to help our colleagues achieve success and offer an inclusive and collaborative culture where your voice is valued. What You'll Do Gather and synthesise insight from across the business into clear actions that drive marketing outcomes, drawing on: NPS and CX feedback Traveller Care data (e.g. Calabrio) Competitor insight Product Marketing \u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "3a5e0a7a35b0",
+      "title": "Assistant Guest Experience Manager",
+      "company": "Hilton",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/details/6008896734?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "Assistant Guest Experience Manager WELCOME TO A WORLD OF OPPORTUNITIES AT THE UK's 1 GREAT PLACE TO WORK , AS VOTED BY OUR TEAM MEMBERS! A new era begins at the London Hilton on Park Lane. Located in the heart of Mayfair, London Hilton on Park Lane was the first Hilton to open within the UK and is close to all that London has to offer. Soaring high above Park Lane, the hotel is famed for its unparalleled five-star luxury. With 453 spacious guest rooms, including 56 suites and a Presidential Sui\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "8d56d9761a49",
+      "title": "2027 Graduate Program - Customer Experience",
+      "company": "Bell",
+      "location": "Montr\u00e9al, Qu\u00e9bec",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009141314?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "\u200bReq Id: 432464 Connection is everything. It drives us to innovate, explore, and stay close to what matters to us most. At Bell, we\u2019re building a more connected future through world-class networks, AI-powered solutions, and digital experiences that elevate how people live, work, and play every day. We believe in empowering people. That\u2019s why we equip our teams with cutting-edge technology, AI tools, and a collaborative environment that supports creativity and growth. Want to be part of a divers\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "c6d44f8ab774",
+      "title": "Digital - Senior Manager / Manager, Customer Insights",
+      "company": "Aritzia",
+      "location": "Greater Vancouver, British Columbia",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6009034868?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-17",
+      "description": "THE BUSINESS We are Everyday Luxury\u2122. It's what we do and how we do it - together. It's working alongside world-class talent in pursuit of world-class results. It's maximizing your potential in a high-performance culture. It's knowing that wherever you are, you belong. It's elevating your world - and the world of those who love and will love Aritzia. It's You. And an endless runway of opportunity. With a Global Support Campus in Vancouver and additional Support Office hubs in major cities acros\u2026",
+      "source": "adzuna",
+      "country": "CA",
+      "tags": [
+        "cx",
+        "insights"
       ]
     },
     {
@@ -706,6 +1382,21 @@
       "location": "Redmond, King County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/6006476747?se=XqUGWxb68RGizdfK4E4t_Q&utm_medium=api&utm_source=638f9cc6&v=B10F0C4B6107E7EC29F4D19DD1E2BE81943D03A9",
+      "posted": "2026-12-16",
+      "description": "Overview Azure's growth depends on making the right capacity available at the right time-and you can help turn the world's most complex cloud infrastructure constraints into reliable customer outcomes. You will join the Azure Core Capacity Management team, where you will connect customer demand, regional intelligence, engineering priorities, and infrastructure supply to enable predictable growth across the United States and the global Azure fleet. You will work with engineering, planning, suppl\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "415de33304cf",
+      "title": "Senior CX Program Manager",
+      "company": "Microsoft Corporation",
+      "location": "Redmond, King County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6006476747?se=CjP6DNz68RGAEf1lvMywyA&utm_medium=api&utm_source=638f9cc6&v=B10F0C4B6107E7EC29F4D19DD1E2BE81943D03A9",
       "posted": "2026-12-16",
       "description": "Overview Azure's growth depends on making the right capacity available at the right time-and you can help turn the world's most complex cloud infrastructure constraints into reliable customer outcomes. You will join the Azure Core Capacity Management team, where you will connect customer demand, regional intelligence, engineering priorities, and infrastructure supply to enable predictable growth across the United States and the global Azure fleet. You will work with engineering, planning, suppl\u2026",
       "source": "adzuna",
@@ -2304,6 +2995,22 @@
       "location": "Manhasset, Nassau County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/6001226229?se=bOoYUBb68RGdfoXxvhEhng&utm_medium=api&utm_source=638f9cc6&v=B1B912F42CAC9C9EB28AC4E71FC5D3282DF9E70F",
+      "posted": "2026-12-12",
+      "description": "Req Number 200653 Job Description Directs, plans, implements and evaluates the development and sustainment of patient, family and customer experience programs and initiatives. Collaborates with leadership team(s) to create the local patient and customer experience strategy utilizing core concepts of Patient Experience. Job Responsibility  Leads and role models organizational values and the Northwell Culture of C.A.R.E.  Maintains strong communication with patients, families, leaders, and team. \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "xm"
+      ]
+    },
+    {
+      "id": "8256c7f798b4",
+      "title": "Director, Patient & Customer Experience",
+      "company": "Northwell Health",
+      "location": "Manhasset, Nassau County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6001226229?se=clxMAdz68RGNRcgV3oPaig&utm_medium=api&utm_source=638f9cc6&v=B1B912F42CAC9C9EB28AC4E71FC5D3282DF9E70F",
       "posted": "2026-12-12",
       "description": "Req Number 200653 Job Description Directs, plans, implements and evaluates the development and sustainment of patient, family and customer experience programs and initiatives. Collaborates with leadership team(s) to create the local patient and customer experience strategy utilizing core concepts of Patient Experience. Job Responsibility  Leads and role models organizational values and the Northwell Culture of C.A.R.E.  Maintains strong communication with patients, families, leaders, and team. \u2026",
       "source": "adzuna",
@@ -4019,6 +4726,22 @@
       ]
     },
     {
+      "id": "45b57723ccb8",
+      "title": "People Insights Visier Platform Manager",
+      "company": "Conexess Group, LLC",
+      "location": "Grand Central, Manhattan",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5996234060?se=7IDJCNz68RGNRcgV3oPaig&utm_medium=api&utm_source=638f9cc6&v=47775A4EF98DA506316AD295F2B3E7F0737045ED",
+      "posted": "2026-12-09",
+      "description": "Job description & Roles and responsibilities The People Insights team turns workforce data into clear, actionable insights that help leaders make better decisions about talent, performance, and organizational health. We combine analytics, reporting, and people science, using established platforms and governance, to diagnose issues, predict trends, measure outcomes, and drive adoption of data driven solutions across People & Operations. The Visier Platform Manager is responsible, in partnership \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
       "id": "5ef44fabc451",
       "title": "Customer Experience Workforce Planning Analyst",
       "company": "Casella Waste Systems, Inc.",
@@ -4458,6 +5181,22 @@
       "location": "Dearborn, Wayne County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5994609898?se=FsKOUxb68RGs87aolCdJjA&utm_medium=api&utm_source=638f9cc6&v=05089935B33FAB34C25D18E48B8054E0BD4BDE50",
+      "posted": "2026-12-08",
+      "description": "As part of the People Analytics & Planning team, the role of Senior Director Employee Experience Analytics will be responsible globally for leading the strategy, design, delivery, and analytics of our employee listening programs. The current survey portfolio includes full census surveys of our global salaried and production employees, lifecycle surveys, always-on-pulse surveys, and various periodic and ad-hoc surveys. We are also deploying technologies such as generative AI to better summarize \u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "d68dfde45d2b",
+      "title": "Sr. Director, Employee Experience Analytics",
+      "company": "Ford Motor Company",
+      "location": "Dearborn, Wayne County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5994609898?se=nGAQBdz68RGb25bEDP8J_g&utm_medium=api&utm_source=638f9cc6&v=05089935B33FAB34C25D18E48B8054E0BD4BDE50",
       "posted": "2026-12-08",
       "description": "As part of the People Analytics & Planning team, the role of Senior Director Employee Experience Analytics will be responsible globally for leading the strategy, design, delivery, and analytics of our employee listening programs. The current survey portfolio includes full census surveys of our global salaried and production employees, lifecycle surveys, always-on-pulse surveys, and various periodic and ad-hoc surveys. We are also deploying technologies such as generative AI to better summarize \u2026",
       "source": "adzuna",
@@ -7958,6 +8697,36 @@
       ]
     },
     {
+      "id": "fa83be46b0f2",
+      "title": "Principal CX Program Manager",
+      "company": "Microsoft Corporation",
+      "location": "Redmond, King County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5991176047?se=CjP6DNz68RGAEf1lvMywyA&utm_medium=api&utm_source=638f9cc6&v=5DDAD218801D40253246000182209BD34B609017",
+      "posted": "2026-12-05",
+      "description": "Overview Are you a customer-obsessed, AI-curious problem-solver who thrives in an inclusive, collaborative global team? Join Engineering Operations (EngOps) - the organization driving operational excellence across the Microsoft Cloud to strengthen quality, reliability, security, and customer trust. As part of EngOps, you'll design solutions that prevent issues before they happen, embed AI-powered automation, and turn signals into actions that deliver measurable customer impact. Our culture of e\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "0c9302e4fee2",
+      "title": "Customer Experience & Sales Support Manager",
+      "company": "Imperial Professionals Ltd",
+      "location": "Stockton-On-Tees, County Durham",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5991281384?se=GPW0E9z68RGb25bEDP8J_g&utm_medium=api&utm_source=638f9cc6&v=7E194A4BC1B3982C24F6FE4A42C6A2AB9B5263D6",
+      "posted": "2026-12-05",
+      "description": "The Customer Experience & Sales Support Manager is responsible for leading and developing a high-performing Customer Care and Sales Support function that delivers exceptional customer experiences while ensuring operational excellence across the order lifecycle. The role will build upon a strong Sales Support foundation and lead the continued transformation of the function from a predominantly transactional order-processing team into a proactive, customer-focused Customer Care operation. Acting \u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
       "id": "1c35ad4f6b91",
       "title": "Manager, Customer Experience - Mid Market",
       "company": "Navex",
@@ -8810,6 +9579,22 @@
       "location": "Guadalupe, Maricopa County",
       "remote": false,
       "url": "https://www.adzuna.com/land/ad/5989598531?se=FsKOUxb68RGs87aolCdJjA&utm_medium=api&utm_source=638f9cc6&v=598EC5BFF0FD3D2E88F40E6060422F12438953A8",
+      "posted": "2026-12-04",
+      "description": "Tempe, Arizona, United States Of America Full time JR-025234 Who We Are: At Avnet, relationships matter. We are a global, FORTUNE \u00ae 500 technology distributor and solutions company that delivers design, supply chain and logistics expertise to customers at every stage of a product's lifecycle. Our employees have a front row seat to the latest innovations shaping the world we live in and the future we share. We're driven to help our customers around the world succeed and we do so by earning the t\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "f71311b25078",
+      "title": "Director, HRIS and People Analytics",
+      "company": "Avnet",
+      "location": "Guadalupe, Maricopa County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5989598531?se=nGAQBdz68RGb25bEDP8J_g&utm_medium=api&utm_source=638f9cc6&v=598EC5BFF0FD3D2E88F40E6060422F12438953A8",
       "posted": "2026-12-04",
       "description": "Tempe, Arizona, United States Of America Full time JR-025234 Who We Are: At Avnet, relationships matter. We are a global, FORTUNE \u00ae 500 technology distributor and solutions company that delivers design, supply chain and logistics expertise to customers at every stage of a product's lifecycle. Our employees have a front row seat to the latest innovations shaping the world we live in and the future we share. We're driven to help our customers around the world succeed and we do so by earning the t\u2026",
       "source": "adzuna",
@@ -10712,6 +11497,22 @@
       "location": "Northallerton, North Yorkshire",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/5986667521?se=Wr35Yhb68RGX1-VnZOg1zg&utm_medium=api&utm_source=638f9cc6&v=3A78E777DCE32B38C4C04ADCD262A27F42659EBA",
+      "posted": "2026-12-02",
+      "description": "Customer Experience Manager Customer Experience Manager (Contact Centre & Customer Insights) Northallerton The Role We're looking for a Customer Experience Manager to join our Customer Experience and Insight team and manage our Customer Contact Centre. You'll lead an excellent customer experience across all access channels, ensuring customers receive a responsive, high-quality and seamless service whenever they contact Broadacres. What You'll Do Reporting to the Assistant Director of Customer a\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "5915ce7061b2",
+      "title": "Customer Experience Manager",
+      "company": "Broadacres Housing Association",
+      "location": "Northallerton, North Yorkshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986667521?se=mEj9Fdz68RGMEORSgHIgww&utm_medium=api&utm_source=638f9cc6&v=3A78E777DCE32B38C4C04ADCD262A27F42659EBA",
       "posted": "2026-12-02",
       "description": "Customer Experience Manager Customer Experience Manager (Contact Centre & Customer Insights) Northallerton The Role We're looking for a Customer Experience Manager to join our Customer Experience and Insight team and manage our Customer Contact Centre. You'll lead an excellent customer experience across all access channels, ensuring customers receive a responsive, high-quality and seamless service whenever they contact Broadacres. What You'll Do Reporting to the Assistant Director of Customer a\u2026",
       "source": "adzuna",
@@ -18893,6 +19694,37 @@
       ]
     },
     {
+      "id": "a56cf7ec092e",
+      "title": "Director, Customer Insights and Engagement - Neuroscience",
+      "company": "Bristol Myers Squibb",
+      "location": "Princeton, Mercer County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5975059740?se=yB--B9z68RGtCNMH3cIQ0A&utm_medium=api&utm_source=638f9cc6&v=6814E7227B09E624985A4D46B21F25BD31BE563A",
+      "posted": "2026-11-22",
+      "description": "At Bristol Myers Squibb, our employees often ask, \"Who are you working for?\"-a question that fuels collaboration, accountability, and urgency in our work. Our purpose-driven culture inspires us to discover, develop, and deliver innovative medicines to prevail over serious diseases. We offer uniquely interesting and meaningful work, opportunities for growth, and a supportive environment that values inclusion, wellbeing, flexibility, and comprehensive benefits. This is work that transforms the li\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "e428a3275784",
+      "title": "Associate Program Manager, Customer Experience",
+      "company": "Kikoff",
+      "location": "San Francisco, California",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5974813845?se=CjP6DNz68RGAEf1lvMywyA&utm_medium=api&utm_source=638f9cc6&v=5C311DF5C15E2F4E7E5D2A3EACDC994B925BC2B9",
+      "posted": "2026-11-22",
+      "description": "Kikoff: The Fintech Powering Financial Security at Scale Kikoff is a profitable, pre-IPO fintech company on a mission to empower everyone to achieve financial security. With record revenue growth in 2025 and a unicorn valuation, we've built a suite of products that help millions of people build credit, access liquidity, and save money. We're scaling fast. Join us if you want to build something meaningful and help millions of people move forward financially. Why Kikoff: This is a consumer fintec\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
       "id": "3ec47e896534",
       "title": "Manager, Charging & Energy Services - CX Home Power",
       "company": "Ford Motor Company",
@@ -23714,6 +24546,38 @@
       ]
     },
     {
+      "id": "1741ebfdfe96",
+      "title": "Product Director - Personalization & Customer Insights",
+      "company": "JPMorgan Chase",
+      "location": "Grand Central, Manhattan",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5971701878?se=yB--B9z68RGtCNMH3cIQ0A&utm_medium=api&utm_source=638f9cc6&v=70B0EEEF9F84C6FB3088780BE93267F5EEAAF931",
+      "posted": "2026-11-19",
+      "description": "Product Director - Personalization & Customer Insights New York, NY, United States and 1 more Job Information  Job Identification 210805670  Job Category Product Management  Business Unit Consumer & Community Banking  Posting Date 12/01/2026, 02:14 PM  Locations 450 W 33rd St, New York, NY, 10001, US2100 El Camino Real, Palo Alto, CA, 94306, US  Job Schedule Full time  Job Shift Day  Base Pay/Salary New York, NY $152,000.00-$285,000.00; Palo Alto, CA $180,500.00-$285,000.00 Job Description Desc\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "656e299c4fcb",
+      "title": "Product Director - Personalization & Customer Insights",
+      "company": "JPMorgan Chase",
+      "location": "Palo Alto, Santa Clara County",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/5971599907?se=yB--B9z68RGtCNMH3cIQ0A&utm_medium=api&utm_source=638f9cc6&v=F84CC9458D406402201F3BDE0431AA88C0C12149",
+      "posted": "2026-11-19",
+      "description": "Product Director - Personalization & Customer Insights New York, NY, United States and 1 more Job Information  Job Identification 210805670  Job Category Product Management  Business Unit Consumer & Community Banking  Posting Date 12/01/2026, 02:14 PM  Locations 450 W 33rd St, New York, NY, 10001, US2100 El Camino Real, Palo Alto, CA, 94306, US  Job Schedule Full time  Job Shift Day  Base Pay/Salary New York, NY $152,000.00-$285,000.00; Palo Alto, CA $180,500.00-$285,000.00 Job Description Desc\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
       "id": "b6aee70be133",
       "title": "Customer Experience Manager",
       "company": "Five Below",
@@ -25612,825 +26476,34 @@
       ]
     },
     {
-      "id": "c09a5998d93b",
-      "title": "Business Analysis Manager, Customer Experience",
-      "company": "T-Mobile USA",
-      "location": "Frisco, Collin County",
+      "id": "248990b1b603",
+      "title": "Product Director \u2013 Personalization & Customer Insights",
+      "company": "JPMorganChase",
+      "location": "New York, US",
       "remote": false,
-      "url": "https://www.adzuna.com/details/5969105804?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "At T-Mobile, we invest in YOU! Our Total Rewards Package ensures that employees get the same big love we give our customers. All team members receive a competitive base salary and compensation package - this is Total Rewards. Employees enjoy multiple wealth-building opportunities through our annual stock grant, employee stock purchase plan, 401(k), and access to free, year-round money coaches. That\u2019s how we\u2019re UNSTOPPABLE for our employees! Job Overview This role supports strategic and operatio\u2026",
+      "url": "https://www.adzuna.com/land/ad/5970372933?se=yB--B9z68RGtCNMH3cIQ0A&utm_medium=api&utm_source=638f9cc6&v=19EE7B1AAB0AE7C080434F46DF84101ED0B6A587",
+      "posted": "2026-11-18",
+      "description": "Description Description You lead by building: teams, products, and the strategy that connects them. Join us to shape how the bank turns customer data into intelligence people can act on, and to grow the product leaders who make it real. As a Product Director in Personalization & Customer Insights (Intelligence) team, you own the product vision and strategy for a portfolio of AI-powered intelligence and recommendation products, and you lead the product managers who deliver it. You set direction,\u2026",
       "source": "adzuna",
       "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "54a9d80be5c9",
-      "title": "People Analytics Strategist - Fortune 500 Benefits (56629)",
-      "company": "Marvin",
-      "location": "Birchdale, Koochiching County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155284?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=8C7B01707EE66B59D314053C164161EA21EFAA1F",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "57066fe76324",
-      "title": "People Analytics Lead - $110K-$145K  Profit Sharing (56629)",
-      "company": "Marvin",
-      "location": "Birchdale, Koochiching County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155288?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=3232E0FC14A8C0355F1DBAE50A7FBCC5CEA04E60",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "0b110c5874c8",
-      "title": "People Analytics Lead - $110K-$145K  Profit Sharing (56701)",
-      "company": "Marvin",
-      "location": "Thief River Falls, Pennington County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155258?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=752458B2AB46158BB76B7F5863EE4065BBD10861",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "7de54bf44bf1",
-      "title": "Sr. People Analytics Partner - Remote Considered (56681)",
-      "company": "Marvin",
-      "location": "US",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5969155239?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=9977BF2121CAC92A847E6F3CFF0E5FA92FB28284",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "d8e0dd0eb5cd",
-      "title": "Sr. People Analytics Partner - Remote Considered (56680)",
-      "company": "Marvin",
-      "location": "Spring Lake Park, Anoka County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5969155233?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=81987186B97DFFFAA18270DFF4FE2CDB6333196F",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f7403c509793",
-      "title": "Principal, People Analytics & Insights Partner (Relocate to Warroad, MN) (58218)",
-      "company": "Marvin",
-      "location": "Buxton, Traill County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155236?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=4A5BC63FAD17716C3FD0DB8265ADBF263AB910E6",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "c67d5eb545f3",
-      "title": "People Analytics Strategist - Fortune 500 Benefits (56757)",
-      "company": "Marvin",
-      "location": "Stephen, Marshall County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155224?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=29FB753F58782FCCF8986C2AD0D5F1D79F3DCEDB",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f51b40c61b3b",
-      "title": "People Analytics Lead - $110K-$145K  Profit Sharing (56736)",
-      "company": "Marvin",
-      "location": "Mentor, Polk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155212?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=1C873651E06FDFEBFC5F2A95D0924D7B3CFD3042",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "9ff33da41a2b",
-      "title": "People Analytics Lead - $110K-$145K  Profit Sharing (56644)",
-      "company": "Marvin",
-      "location": "Gonvick, Clearwater County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155215?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=400C5926DBA97DBC8F5EDBAE1F0C6CA24D0AFACD",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "4f081a59733b",
-      "title": "People Analytics Strategist - Fortune 500 Benefits (58243)",
-      "company": "Marvin",
-      "location": "Hoople, Walsh County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155187?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=0D60C370D24ED7C7784EBFBC345B33141792E706",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "161ba2cfd609",
-      "title": "People Analytics Strategist - Fortune 500 Benefits (56670)",
-      "company": "Marvin",
-      "location": "US",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5969155188?se=5HybIZ3i8RG6_8X6c14vlA&utm_medium=api&utm_source=638f9cc6&v=DB2D5614844617B0844551E94B51D04101079026",
-      "posted": "2026-11-17",
-      "description": "Job Overview The Principal, People Analytics & Insights Partner serves as the senior strategic advisor for people analytics, employee listening, and organizational insights. This role establishes Marvin's people analytics vision, measurement framework, and approach to translating people data into actionable business insight. The Principal partners with executive leadership to identify talent and organizational opportunities, answer critical business questions, and support data-informed decision\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "7fd9137263dd",
-      "title": "Customer Experience Specialist",
-      "company": "Cedar",
-      "location": "London, UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5969090001?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Customer Experience Specialist Sector: Not for Profit Location: London (Hybrid, 2 days per week in the office) Salary: \u00a340,000 - \u00a345,000 per annum Contract: Permanent We are working with a well-established, high-profile not-for-profit organisation to recruit a Customer Experience Specialist to join its growing Customer Engagement team and push forward AI adoption. This is an exciting opportunity for someone who is passionate about delivering exceptional customer experiences and interested in ho\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "78f1987044a4",
-      "title": "Customer Experience Representative",
-      "company": "Vermelo RPO",
-      "location": "UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5969088980?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Customer Experience Representative We are recruiting for experienced Customer Service professionals to work for a well-known, established insurance company! If you have at least one year\u2019s customer service experience, excellent keyboard skills and the ability to work in a fast-paced environment\u2026 this could be the role for you! We have roles available in Sunderland for a start date of 4th January 2027 This is a full time position, working a shift pattern covering the opening hours of 8am \u2013 8:30p\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "79916ac6beef",
-      "title": "Customer Experience Manager - Insurance Sector",
-      "company": "Massenhove Recruitment Limited",
-      "location": "South East England, UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5969088700?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Customer Experience Manager Location: UK Industry: Insurance / Motor Insurance Broking The Opportunity We are looking for an experienced Customer Experience Manager to lead and develop a customer service team within a busy insurance business. This is a hands-on management role combining customer experience, team leadership, operational performance and credit control responsibilities. You will be responsible for ensuring customers receive an efficient, fair and professional service while maintai\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "36ad1deb9cc0",
-      "title": "Dynamics 365 Customer Insights Solution Lead (Banking), Global (UK and Europe)",
-      "company": "Yadimen Consulting Limited",
-      "location": "The City, Central London",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5968621519?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Dynamics 365 Customer Insights Solution Lead (Banking), Global (UK and Europe) Contract: Duration being confirmed. Start: Being confirmed. Location: Hybrid, London. Open to consultants based in the United Kingdom. Day rate: GBP 500 a day, inside IR35. Language: English. The programme Our client, a top-tier systems integrator, needs a Dynamics 365 Customer Insights expert for a leading UK bank's personal banking division. You will be the product's technical authority, its champion with the busin\u2026",
-      "source": "adzuna",
-      "country": "GB",
       "tags": [
         "cx",
         "insights"
       ]
     },
     {
-      "id": "2d58c8012e18",
-      "title": "Voice of Customer Manager",
-      "company": "Centrica",
-      "location": "London, UK",
+      "id": "4208c44c9a4a",
+      "title": "Early Careers: Employee Experience Internship - Atlanta - Summer 2027",
+      "company": "WTW",
+      "location": "Atlanta, Fulton County",
       "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5968884677?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Join us, be part of more. We\u2019re so much more than an energy company. We\u2019re a family of brands revolutionising how we power the planet. We're energisers. One team of 21,000 colleagues that's energising a greener, fairer future by creating an energy system that doesn\u2019t rely on fossil fuels whilst living our powerful commitment to igniting positive change in our communities. Here, you can find more purpose, more passion, and more potential. That\u2019s why working here is MoreThanACareer. We do energy \u2026",
+      "url": "https://www.adzuna.com/land/ad/5970359312?se=wFtNCNz68RG-eJjj1jugew&utm_medium=api&utm_source=638f9cc6&v=312279E31AC671AB4F46D2A9B78257810663A767",
+      "posted": "2026-11-18",
+      "description": "Description Employment-based non-immigrant visa sponsorship and/or assistance is not offered for this specific job opportunity. We will only consider candidates who are currently authorized to work in the United States and who will not require sponsorship now or in the future. Please note: student visas, CPT, OPT, H-1B, TN, and other temporary work authorizations are considered restricted forms of employment eligibility. Once these expire, the candidate must be able to present another valid for\u2026",
       "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "92233f069288",
-      "title": "Customer Experience Team Leader",
-      "company": "Queensland Government",
-      "location": "Brisbane, Brisbane Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968348511?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "About Service Queensland in Brisbane CityService Queensland provides a clearer front door to a range of Queensland Government services, helping customers better access the services they need, when and where it suits them. It is a fresh approach to accessing government services in person, over the phone or online, helping customers know where to start, understand their options and know what to do next. As an employee of the Department of Customer Services, Open Data and Small and Family Business\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "cc0b8b414a78",
-      "title": "Employee Experience and Inclusion Manager",
-      "company": "BAE Systems",
-      "location": "Australia",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968464876?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Job Location: Edinburgh Parks, Osborne Naval Shipyard or Flinders Street, South Australia, Melbourne \u2013 VIC or Liverpool Street - NSW \u2013 We offer a range of hybrid and flexible working arrangements \u2013 please speak to your recruiter about the options for this particular role. Who we are: Join BAE Systems and you'll be part of something bigger. As a valued member of our global colleague network, you'll bring your unique skills and perspectives to help pioneer progress and protect what matters most. \u2026",
-      "source": "adzuna",
-      "country": "AU",
+      "country": "US",
       "tags": [
         "ex"
-      ]
-    },
-    {
-      "id": "42a59ebd63b0",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968640241?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "ad2d38d119fb",
-      "title": "Customer Experience Officer",
-      "company": "Queensland Government",
-      "location": "Brisbane, Brisbane Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968348512?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "About Service Queensland in Brisbane CityService Queensland delivers a new front door so Queenslanders can better access the government services they need, when and where it suits them. It is a fresh approach to accessing government services in person, over the phone or online, helping customers know where to start, understand their options and know what to do next. As an employee of the Department of Customer Services, Open Data and Small and Family Business, you will deliver the Service Queen\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "afe4b948222a",
-      "title": "Customer Experience Representative - Casual (Internal Only)",
-      "company": "CDC NSW",
-      "location": "Lalor Park, Blacktown Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968532497?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "The Role: Do you have exceptional attention to detail and thrive on working in a fast-paced environment? Is excellence in customer service important to you? We are looking for a dynamic Customer Service Representative to join the team at our Operations & Customer Centre in Seven Hills. This role will administer our customer feedback and complaints management systems and processes. As a first point of contact, Customer Service Representative will provide CDC\u2019s customers with a positive experienc\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "a26a4af477c2",
-      "title": "Sr Manager, Customer Experience Measurements & Insights",
-      "company": "T-Mobile USA, Inc.",
-      "location": "Frisco, Collin County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5968924235?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "At T-Mobile, we invest in YOU! Our Total Rewards Package ensures that employees get the same big love we give our customers. All team members receive a competitive base salary and compensation package - this is Total Rewards. Employees enjoy multiple wealth-building opportunities through our annual stock grant, employee stock purchase plan, 401(k), and access to free, year-round money coaches. That\u2019s how we\u2019re UNSTOPPABLE for our employees! Job Overview This role leads the measurement and analy\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "58e4c2f11d65",
-      "title": "Associate Director, Experience Strategist",
-      "company": "Kyndryl",
-      "location": "Frisco, Collin County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5969231774?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Fully Remote US152101 WASHINGTON (US152101) PROMONTO No City (KUS51441) Virginia Default MY0 Dallas (USDALFRI) Frisco AI HUB Full time R-71902 Who We Are At Kyndryl, we design, build, manage and modernize the mission-critical technology systems that the world depends on every day. So why work at Kyndryl? We are always moving forward - always pushing ourselves to go further in our efforts to build a more equitable, inclusive world for our employees, our customers and our communities. The Role Wh\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "other"
-      ]
-    },
-    {
-      "id": "8ba1b5f83c0f",
-      "title": "Voice of Customer Manager",
-      "company": "British Gas",
-      "location": "Reading, Berkshire",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5969345136?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Description Join us, be part of more. We're so much more than an energy company. We're a family of brands revolutionising how we power the planet. We're energisers. One team of 21,000 colleagues that's energising a greener, fairer future by creating an energy system that doesn't rely on fossil fuels whilst living our powerful commitment to igniting positive change in our communities. Here, you can find more purpose, more passion, and more potential. That's why working here is MoreThanACareer. W\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f4980b734b23",
-      "title": "Voice of Customer Manager",
-      "company": "British Gas",
-      "location": "Glasgow, Scotland",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5969345123?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Description Join us, be part of more. We're so much more than an energy company. We're a family of brands revolutionising how we power the planet. We're energisers. One team of 21,000 colleagues that's energising a greener, fairer future by creating an energy system that doesn't rely on fossil fuels whilst living our powerful commitment to igniting positive change in our communities. Here, you can find more purpose, more passion, and more potential. That's why working here is MoreThanACareer. W\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "9fc877a55af1",
-      "title": "Customer Experience Leader",
-      "company": "Indigo Books & Music",
-      "location": "Lethbridge region, Alberta",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5969570930?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Job Description The Customer Experience Leader is the execution lead of all customer programs and results. This position role models and coaches to create a high-performance, customer-focused environment where employees build their capabilities, contribute to team success, and bring the Indigo brand to life through meaningful business outcomes. KEY PERFORMANCE METRICS Net Promoter Score (NPS) Net sales and profitability Loyalty (plum and email acquisition) Promotional execution Store engagement\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "a72f98ce8df6",
-      "title": "Customer Experience Lead - Chelmsford, Ontario (26.25 hours/week)",
-      "company": "Scotiabank",
-      "location": "Chelmsford, Greater Sudbury",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5968725984?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Requisition ID: 279359 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role What you\u2019ll be doing\u2026 Our Customer Experience Leads are responsible for overseeing our high performing Retail Service teams. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. We are looking for an enthusiastic, driven individual who will lead and support our Customer Experience Associate\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "2f5adee1226a",
-      "title": "Customer Experience Associate - Garden City, Winnipeg, MB (Full time))",
-      "company": "Scotiabank",
-      "location": "Winnipeg region, Manitoba",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5968725960?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Requisition ID: 279582 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "36c8efd78e75",
-      "title": "Customer Experience Associate - Windsor, NS (22.5 Hours / Week)",
-      "company": "Scotiabank",
-      "location": "Windsor, Hants",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5968725961?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Requisition ID: 279436 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "6ee67f195a8b",
-      "title": "Customer Experience Associate - Burnaby Main Branch, Burnaby, BC (15 hours/week)",
-      "company": "Scotiabank",
-      "location": "Canada",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5968725964?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Requisition ID: 279364 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "6dff52bd2010",
-      "title": "Head of Customer Experience & Design",
-      "company": "Webjet.com.au",
-      "location": "Leigh Creek, Moorabool Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968810697?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "WebJet has been Australia and New Zealand's go-to for going places since 1998. From flights (domestic and international) to hotels, holiday packages, car hire, tours and travel insurance, we've got your whole trip handled. With more than 25 years of travel know-how built into every search, we're by your side for every flight, stay, experience, and ride. Our home base is Melbourne, but we work hybrid. Tuesdays and Wednesdays we\u2019re in the office together for collaboration, workshops and connectio\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "1442641117e0",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=GsBSSGPj8RGEcrX_ukwmEQ&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "5b005a202c27",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=xKsRSWPj8RGK3JYNv1VrhA&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "cb72542c0fcf",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=kOivTGPj8RGEcrX_ukwmEQ&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "9422316e5752",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=nFMZeS3k8RGZwdpYgKCx6A&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "2c03097cf51d",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=UuKmeS3k8RGrx_HhRV6V0Q&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "f2ad402019c4",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=_nzPfS3k8RGEmIA4kTcfZA&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "81346641346a",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=kmg0lvPk8RGB-bDIy5dDgQ&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "4c0fce0f8085",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=9GWSl_Pk8RGW3bUL06AphQ&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "51a992fe8d45",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=7Oo9nPPk8RGB-bDIy5dDgQ&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "d630eb7906b5",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=cJWQM7fl8RGdm5BXXxOwpQ&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f9f98d18f374",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=wmx_NLfl8RG87ep8xTpr4Q&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "681b4e3c8da5",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=4Ak5OLfl8RG87ep8xTpr4Q&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "eb047fdc0df9",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=FHUkTn_m8RG3nZ-LYijpoQ&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "78e21576d0c7",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=zOt8U3_m8RGxz9-eUdfqSQ&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "71361b970d85",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=NnhqxWTn8RGCSsN2jRBeTA&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "e4c184a3e34e",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=nPr2zWTn8RGvZO6IHMnNAw&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "d018f5129241",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=whx40Cno8RGOgP-gxABhVg&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c15bda7b17f6",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=VrZg2Cno8RGLYqZYfSmpUQ&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "a4f2699fd8db",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968639702?se=SEFWKvHo8RGq4p5KapsR2w&utm_medium=api&utm_source=638f9cc6&v=C54C3EE35CD2D6A95A10C3DCB8846CD738367C74",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c4d6693627fe",
-      "title": "Customer Listening Specialist",
-      "company": "Australia Retirement Trust",
-      "location": "East Brisbane, Brisbane",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/land/ad/5968640241?se=ljxVMvHo8RGNKuNG3uSlJw&utm_medium=api&utm_source=638f9cc6&v=AA312D95404183C021532ABB44958963D4AA769F",
-      "posted": "2026-11-17",
-      "description": "Description We\u2019re all about helping our members make the most of their money. And while they go after their goals, you can too. As a Customer Listening Specialist, you'll be responsible for gathering, analysing and interpreting customer feedback to generate insights that support data-informed decision making and improved customer experiences. You'll work across a broad range of feedback channels, including surveys, complaints, call transcripts, digital interactions and operational data, helping\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "0ce5014e84b3",
-      "title": "Customer Experience Specialist",
-      "company": "Babybee Prams Pty",
-      "location": "Yarraville, Maribyrnong Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5968639702?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-17",
-      "description": "Customer Service Specialist  Expos Yarraville, Melbourne VIC | Part Time, 6-Month Contract | Approx. 30.4 hours per week Salary guide: $75,000 \u2013 $80,000 pro rata, plus superannuation We\u2019re looking for an experienced, warm and solutions-focused Customer Service Specialist who genuinely loves helping customers, solving problems and making things better. Someone who can turn a tricky customer moment into a positive brand experience, while also asking, \u201cHow do we stop this from happening again?\u201d At\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
       ]
     }
   ]
