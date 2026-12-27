@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-26T12:39:15Z",
-  "count": 1343,
+  "updated": "2026-12-27T12:52:59Z",
+  "count": 1266,
   "jobs": [
+    {
+      "id": "2b637fb56801",
+      "title": "Customer Experience Specialist - Part Time",
+      "company": "Northwest Bank",
+      "location": "Pittsburgh, Allegheny County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6022629610?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-27",
+      "description": "PA0260 Mt. Lebanon Job Description DESCRIPTION Build what\u2019s next. Start here. At Northwest Bank, we invest in people who move with intention, those who want to grow quickly, learn continuously, and create meaningful experiences for others. Whether you\u2019re early in your career or seeking a strong next step, this role offers a foundation in banking, finance, and the customer experience. Why this role matters You set the tone. As the first point of connection, you shape how customers experience Nor\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
     {
       "id": "ad32b790188d",
       "title": "Customer Experience Specialist",
@@ -28,6 +43,52 @@
       "description": "Customer Experience Specialist Service Today | Federalsburg, MD Location: Federalsburg, MD Employment Type: Full-Time | On-Site Pay: $17\u2013$20/hour, based on experience, plus performance-based incentives Schedule: Rotating weekly schedules. Must be available to work evenings, rotating weekends and holidays. Reports To: Customer Service Manager Join the Service Today Team! Are you a people person who thrives in a fast-paced environment, enjoys solving problems, and takes pride in delivering except\u2026",
       "source": "adzuna",
       "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "2dacfd8ac147",
+      "title": "Digital Employee Experience Senior Engineer, IT Client Services",
+      "company": "Cardinal Health",
+      "location": "Tarrytown, Travis County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6021971262?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-26",
+      "description": "Country-wide Remote US-Nationwide-FIELD Full time 20189668 What IT Client Services contributes to Cardinal Health Information Technology oversees the effective development, delivery, and operation of computing and information services. This function anticipates, plans, and delivers Information Technology solutions and strategies that enable operations and drive business value. IT Client Services provides Tier 1-3 virtual and physical support to the organization's end users for software, hardwar\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex"
+      ]
+    },
+    {
+      "id": "1d9fc9c5913c",
+      "title": "Principal, People Analytics",
+      "company": "American Airlines",
+      "location": "Fort Worth, Tarrant County",
+      "remote": false,
+      "url": "https://www.adzuna.com/details/6021955715?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-26",
+      "description": "Intro Are you ready to explore a world of possibilities, both at work and during your time off? Join our American Airlines family, and you'll travel the world, grow your expertise, and become the best version of you. As you embark on a new journey, you'll tackle challenges with flexibility and grace, learning new skills and advancing your career while having the time of your life. Feel free to enrich both your personal and work life and hop onboard! Why you'll love this job This position is wit\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "3ca2ed161d98",
+      "title": "Microsoft Portfolio Manager Customer Experiences",
+      "company": "World Wide Technology, Inc.",
+      "location": "Alberta, Canada",
+      "remote": false,
+      "url": "https://www.adzuna.ca/details/6022046732?utm_medium=api&utm_source=638f9cc6",
+      "posted": "2026-12-26",
+      "description": "Shape Microsoft customer experiences across Canada using portfolio strategy, executive briefings, events, and measurable follow-through at World Wide Technology. As Microsoft Customer Engagement Portfolio Manager, you own Innovation Hub, Executive Briefing Center, and event portfolios across WWT and Softchoice. You align experiences with Frontier offers, Microsoft priorities, customer needs, and adoption outcomes. The work connects sellers, accounts, technical experts, facilitators, and partner\u2026",
+      "source": "adzuna",
+      "country": "CA",
       "tags": [
         "cx"
       ]
@@ -365,6 +426,22 @@
       "country": "CA",
       "tags": [
         "ex",
+        "insights"
+      ]
+    },
+    {
+      "id": "bdbccfc497d1",
+      "title": "Sr. Manager, Customer Insights",
+      "company": "PGA Tour Superstore",
+      "location": "US",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6020734965?se=7Hu57_MB8hG9T98GgRMdPQ&utm_medium=api&utm_source=638f9cc6&v=15DB9F634B7D18229CAA45AE79EFA14B40004490",
+      "posted": "2026-12-25",
+      "description": "Overview At PGA TOUR Superstore, we're always looking for enthusiastic, self-motivated, flexible individuals who will share a passion for helping transform our business. As one of the fastest growing specialty retailers, we're dedicated to hiring selfless team players from different backgrounds to influence the growth of our organization. Part of the Arthur M. Blank Family of Businesses, PGA TOUR Superstore continuously strives to create a family culture for our Associates - driven by our visio\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
         "insights"
       ]
     },
@@ -930,6 +1007,68 @@
       "location": "London, UK",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/6020200836?se=no2MFSkB8hGN-qHUYimrfQ&utm_medium=api&utm_source=638f9cc6&v=0711258B2A61AF408E7F1AE1D233FEE5F2D50BA4",
+      "posted": "2026-12-24",
+      "description": "Customer Experience Manager \u2013 Part Time (3 days per week) 3-Month Contract | 3 Days per Week | Hybrid Working | Park Royal, London | \u00a352,000 FTE (Pro Rota) We are recruiting on behalf of a growing food and retail business for an experienced Complaints & Customer Care Manager to join them on a 3-month contract. Working 3 days per week in a hybrid capacity, this hands-on role will take ownership of customer complaints, enquiries and feedback across restaurant and grocery channels. You will be res\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "67cd0a17f5c8",
+      "title": "Customer Experience Team Leader",
+      "company": "Weichert, Realtors",
+      "location": "Crestwood, Houston",
+      "remote": false,
+      "url": "https://www.adzuna.com/land/ad/6019937168?se=hFqL6PMB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=638f9cc6&v=45E4BD2EAB551480367D5E21CC70A251C1FFC7AF",
+      "posted": "2026-12-24",
+      "description": "Weichert Workforce Mobility is hiring a Customer Experience Team Leader. This can be remote for the right candidate. Must have relocation industry experience to be considered. The Customer Experience Team Leader leads and supports the relocation service team, training new staff, resolving service issues, and ensuring data integrity. They may manage a smaller caseload for VIPs and designated customers if required. Job responsibilities include, but are not limited to, the following: Provides lead\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "e485f372cc16",
+      "title": "Contract role: Customer Experience (CX) Transformation Consultant at USA (Remote) - Open for W2",
+      "company": "Yochana IT Solutions",
+      "location": "US",
+      "remote": true,
+      "url": "https://www.adzuna.com/land/ad/6020141990?se=urwQ7vMB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=638f9cc6&v=0F677350ACC381E1796CEADCEFBB303ADDCF9411",
+      "posted": "2026-12-24",
+      "description": "Customer Experience (CX) Transformation Consultant USA (Remote) Long Term Contract \u2013 12 months  Mandatory skill: Strategy & Transformation CX Strategy, Customer Journey Mapping, Experience Design Business Strategy, Operating Model Transformation, Process Optimization Digital Strategy, CRM Transformation, Automation Business Analysis, Gap Analysis, Strategic Advisory Persona Development, Voice of Customer, Customer Insights Organizational Change Management, Stakeholder Engagement Design Thinking\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "5ebb868ca71e",
+      "title": "Contract role: Customer Experience (CX) Transformation Consultant at USA (Remote) - Open for W2",
+      "company": "Yochana IT Solutions",
+      "location": "US",
+      "remote": true,
+      "url": "https://www.adzuna.com/land/ad/6020141990?se=7Hu57_MB8hG9T98GgRMdPQ&utm_medium=api&utm_source=638f9cc6&v=0F677350ACC381E1796CEADCEFBB303ADDCF9411",
+      "posted": "2026-12-24",
+      "description": "Customer Experience (CX) Transformation Consultant USA (Remote) Long Term Contract \u2013 12 months  Mandatory skill: Strategy & Transformation CX Strategy, Customer Journey Mapping, Experience Design Business Strategy, Operating Model Transformation, Process Optimization Digital Strategy, CRM Transformation, Automation Business Analysis, Gap Analysis, Strategic Advisory Persona Development, Voice of Customer, Customer Insights Organizational Change Management, Stakeholder Engagement Design Thinking\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "a643a9772766",
+      "title": "Customer Experience Manager",
+      "company": "Pertemps London",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6020200836?se=EqS8DPQB8hG9T98GgRMdPQ&utm_medium=api&utm_source=638f9cc6&v=0711258B2A61AF408E7F1AE1D233FEE5F2D50BA4",
       "posted": "2026-12-24",
       "description": "Customer Experience Manager \u2013 Part Time (3 days per week) 3-Month Contract | 3 Days per Week | Hybrid Working | Park Royal, London | \u00a352,000 FTE (Pro Rota) We are recruiting on behalf of a growing food and retail business for an experienced Complaints & Customer Care Manager to join them on a 3-month contract. Working 3 days per week in a hybrid capacity, this hands-on role will take ownership of customer complaints, enquiries and feedback across restaurant and grocery channels. You will be res\u2026",
       "source": "adzuna",
@@ -2019,6 +2158,69 @@
       "location": "Stafford, Staffordshire",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/6018098203?se=UNY6FykB8hGZnYC8_vYgJA&utm_medium=api&utm_source=638f9cc6&v=23DCCDA4418F831885086F69E156ED18D263BFFF",
+      "posted": "2026-12-23",
+      "description": "Job Description Summary The Electrification Customer Experience Leader is responsible for owning and governing the Customer Experience (CX) process, tools, and performance reporting across GE Vernova's Electrification segment. The role ensures that customer feedback (NPS, CSAT, Voice of Customer, and customer complaints) is captured consistently, analyzed rigorously, and converted into actionable improvement plans that raise customer satisfaction and brand loyalty. The role executes the enterpr\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "c260c39edfc6",
+      "title": "Senior Customer Experience Transformation Consultant - Remote / Telecommute",
+      "company": "Cynet Systems",
+      "location": "US",
+      "remote": true,
+      "url": "https://www.adzuna.com/land/ad/6018776703?se=urwQ7vMB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=638f9cc6&v=F7940570E77A1FEB7C264179AD9E97A36436D37D",
+      "posted": "2026-12-23",
+      "description": "We are looking for Senior Customer Experience Transformation Consultant - Remote / Telecommute for our client in Jersey City, NJ Job Title: Senior Customer Experience Transformation Consultant - Remote / Telecommute Job Location: Jersey City, NJ Job Type: Contract Pay Range: $50.00hr - $55.00hr Job Overview: We are seeking an experienced Experience Consultant - Customer & Experience Transformation with strong expertise in Strategy & Transformation, Customer Experience (CX), Digital Transformati\u2026",
+      "source": "adzuna",
+      "country": "US",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "2a6075c4dd02",
+      "title": "Customer Experience Segment Leader - Electrification",
+      "company": "GE Vernova",
+      "location": "Stafford, Staffordshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6018098203?se=xnSNB_QB8hG9T98GgRMdPQ&utm_medium=api&utm_source=638f9cc6&v=23DCCDA4418F831885086F69E156ED18D263BFFF",
+      "posted": "2026-12-23",
+      "description": "Job Description Summary The Electrification Customer Experience Leader is responsible for owning and governing the Customer Experience (CX) process, tools, and performance reporting across GE Vernova's Electrification segment. The role ensures that customer feedback (NPS, CSAT, Voice of Customer, and customer complaints) is captured consistently, analyzed rigorously, and converted into actionable improvement plans that raise customer satisfaction and brand loyalty. The role executes the enterpr\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "8debd0362d5d",
+      "title": "Customer Experience Segment Leader - Electrification",
+      "company": "GE Vernova",
+      "location": "Stafford, Staffordshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6018098203?se=5k2JCPQB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=638f9cc6&v=23DCCDA4418F831885086F69E156ED18D263BFFF",
+      "posted": "2026-12-23",
+      "description": "Job Description Summary The Electrification Customer Experience Leader is responsible for owning and governing the Customer Experience (CX) process, tools, and performance reporting across GE Vernova's Electrification segment. The role ensures that customer feedback (NPS, CSAT, Voice of Customer, and customer complaints) is captured consistently, analyzed rigorously, and converted into actionable improvement plans that raise customer satisfaction and brand loyalty. The role executes the enterpr\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx",
+        "insights"
+      ]
+    },
+    {
+      "id": "83a5682db190",
+      "title": "Customer Experience Segment Leader - Electrification",
+      "company": "GE Vernova",
+      "location": "Stafford, Staffordshire",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6018098203?se=fDjnEPQB8hG9T98GgRMdPQ&utm_medium=api&utm_source=638f9cc6&v=23DCCDA4418F831885086F69E156ED18D263BFFF",
       "posted": "2026-12-23",
       "description": "Job Description Summary The Electrification Customer Experience Leader is responsible for owning and governing the Customer Experience (CX) process, tools, and performance reporting across GE Vernova's Electrification segment. The role ensures that customer feedback (NPS, CSAT, Voice of Customer, and customer complaints) is captured consistently, analyzed rigorously, and converted into actionable improvement plans that raise customer satisfaction and brand loyalty. The role executes the enterpr\u2026",
       "source": "adzuna",
@@ -3454,6 +3656,21 @@
       "location": "UK",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/6012184193?se=YL8KEikB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=638f9cc6&v=A60FA11AE70DDE3A4B2F1BB38E0D2AB2491AB539",
+      "posted": "2026-12-20",
+      "description": "End Date Friday 08 January 2027 Salary Range \u00a3106,565 - \u00a3125,370 We support flexible working \u2013 click here for more information on flexible working options Flexible Working Options Hybrid Working, Job Share Job Description Summary . Job Description JOB TITLE: Head of Customer Experience LOCATION: Bristol, Chester, Edinburgh, Halifax, Leeds, London, Manchester Salary: \u00a3106,565 - \u00a3125,370 for outside of London, for London, \u00a3126,523 - \u00a3148,850 HOURS: Full-Time WORKING PATTERN: Our work style is hyb\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "9099aeaf7ebd",
+      "title": "Head of Customer Experience",
+      "company": "Lloyds Bank",
+      "location": "UK",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012184193?se=XL84A_QB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=638f9cc6&v=A60FA11AE70DDE3A4B2F1BB38E0D2AB2491AB539",
       "posted": "2026-12-20",
       "description": "End Date Friday 08 January 2027 Salary Range \u00a3106,565 - \u00a3125,370 We support flexible working \u2013 click here for more information on flexible working options Flexible Working Options Hybrid Working, Job Share Job Description Summary . Job Description JOB TITLE: Head of Customer Experience LOCATION: Bristol, Chester, Edinburgh, Halifax, Leeds, London, Manchester Salary: \u00a3106,565 - \u00a3125,370 for outside of London, for London, \u00a3126,523 - \u00a3148,850 HOURS: Full-Time WORKING PATTERN: Our work style is hyb\u2026",
       "source": "adzuna",
@@ -5446,6 +5663,21 @@
       "location": "Waterloo, South East London",
       "remote": false,
       "url": "https://www.adzuna.co.uk/jobs/land/ad/6009507174?se=gLScECkB8hGavoKd6g1hSw&utm_medium=api&utm_source=638f9cc6&v=58A012042DD3FEF10945DD8A83B6C7A4FAD931E6",
+      "posted": "2026-12-18",
+      "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
+      "source": "adzuna",
+      "country": "GB",
+      "tags": [
+        "cx"
+      ]
+    },
+    {
+      "id": "3bc8399a5b73",
+      "title": "Delivery Advisor, Customer Experience Regimes, Data Analyst",
+      "company": "DFT Operator",
+      "location": "Waterloo, South East London",
+      "remote": false,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009507174?se=Fg06__MB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=638f9cc6&v=58A012042DD3FEF10945DD8A83B6C7A4FAD931E6",
       "posted": "2026-12-18",
       "description": "About DFT Operator Join Our Team at DFTO DFTO is the government\u2019s public sector rail owning group. Its purpose is to bring all currently privately-owned train operators into public ownership in advance of the creation of Great British Railways in 2027 - and deliver improvements in the here and now by unifying and integrating train operations under common public ownership. DFTO has over 30,000 employees, runs over 11,000 services a day and delivers over 930 million customer journeys across its n\u2026",
       "source": "adzuna",
@@ -19229,1455 +19461,6 @@
       "tags": [
         "ex",
         "insights"
-      ]
-    },
-    {
-      "id": "a2d1a0238290",
-      "title": "Customer Experience Supervisor",
-      "company": "Work With Us",
-      "location": "Cranbourne North, Casey Area",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5978622094?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "About The Lost Dogs' Home At The Lost Dogs\u2019 Home, we give animals the best chance of a happy and healthy life. We care for lost dogs, cats and other companion animals, reunite pets with their families and find new homes for animals in need. We\u2019re looking for an accomplished Customer Experience Supervisor to lead an exceptional, compassionate and solution-focused service across our North Melbourne and Cranbourne locations. This is an opportunity to shape a contemporary customer experience functi\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "a9aa8a218cb8",
-      "title": "CX Customer Solutions Specialist - Cooper Lighting Solutions",
-      "company": "Signify",
-      "location": "Peachtree City, Fayette County",
-      "remote": false,
-      "url": "https://www.adzuna.com/land/ad/5979805905?se=MF6EHLfp8RGWY9j5C4A84g&utm_medium=api&utm_source=638f9cc6&v=62CAD095A432F146D6EE00F15E7BFF3D90CC8469",
-      "posted": "2026-11-26",
-      "description": "About Signify Through bold discovery and cutting-edge innovation, we lead an industry that is vital for the future of our planet: lighting. Through our leadership in connected lighting and the Internet of Things, we're breaking new ground in data analytics, AI, and smart solutions for homes, offices, cities, and beyond. At Signify, you can shape tomorrow by building on our incredible 125 year legacy while working toward even bolder sustainability goals. Our culture of continuous learning, creat\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "325051f52b3d",
-      "title": "Senior Manager, Customer Insights",
-      "company": "Dow Jones & Company",
-      "location": "New York City, New York",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5979123307?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Job Description: About the Team: Dow Jones is a global provider of news and business information, delivering content to consumers and organizations around the world across multiple formats, including print, digital, mobile, and live events. Dow Jones has produced unrivaled quality content for more than 130 years and today has one of the world\u2019s largest news-gathering operations globally. It is home to leading publications and products including the flagship Wall Street Journal, Barron\u2019s, Market\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "cd57750a5bc6",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Grandview Heights, Franklin County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979714589?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=70C2C68BA41C44E3C76106E45E16271A0C5D3382",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "2f115a7091c2",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Five Points, Wake County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979712687?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=512AFB148395A918A625EE0114DFF79AB16B0572",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "e4ee51737c6d",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Atlanta, Fulton County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979712101?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=3ED499F6A32E0463357725F2C59895EAB420CF02",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "82aece6d3894",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Springfield, Sangamon County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5979711452?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f28d2b4f33b6",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Nashville, Davidson County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979707594?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=BBD5EFA28E5889D839E9F1D2CDAA4F9CDE1387EE",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "332f5b34d6ac",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Lansing, Ingham County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979706030?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=1FE42B7B6C60C23342614F8B6FE6E412F16CAE88",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "bb926f90bf1b",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Uptown, Marion County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979703655?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=D56BA2B10A97FC14167B2DF330540952BF241469",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "3874932bbd1e",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Tumwater, Thurston County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979702754?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=1108AD651691365FB35908BB0371014DB35FA557",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "1ab790588237",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Boston, Suffolk County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979702453?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=E1DB1B6B54F254EBF26CBFA754A3FBC8019DD73C",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "a9fad85f876d",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Cedar, Cole County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979690646?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=A19C406995BF1EC630D8F7BCF8BD0F64ACD30353",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "d255f9d55a67",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Edgewood, Richland County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979682836?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=372943F9DF5F598E6BF1B7F3C19E2199D024D5F3",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "93321fcfa722",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Saint Paul, Ramsey County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979682842?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=5EDB5596306FA7431A456A53F7364C6C7829DD79",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "2c94417ef24c",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Madison, Dane County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979682030?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=2488E8CC498898615CC94767BF4866D118F53569",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "ec6d0f172b56",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Annapolis, Anne Arundel County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979681578?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=021F584DF7ACB80903706FE937537BDDA2D27BF9",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "699a0c30e36b",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Trenton, Mercer County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979681257?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=D71E8E31DE9A6176619C00793041CFF2F87B50B8",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "c3a643137ef1",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Frankfort, Franklin County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979678567?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=EE5AACBFC5205D1B283447ADDDF78EA75F06C55C",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "92f332f0cda0",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Phoenix, Maricopa County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979678081?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=4B7C5DC4C969190100D00835E2ADF8F47A2EF7AA",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "12d14593dcb1",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Chisolm, Montgomery County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979675657?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=95E3B53817A5BD7B2F0D8A23F1A12DB4014DB086",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f5eb47ea0e9f",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Jackson, Hinds County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979667908?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=63AD32CAB448528B44EE76531DED23C56ED530F0",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "10c8fc46017f",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Oklahoma City, Oklahoma County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979665736?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=5079B281B35794A5263F795919CBD3E88CC31797",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f06ec8ea6e11",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Salem, Marion County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979659472?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=00A5ECAB8E2E343E07A81C861D0EADD81F08819C",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "43c79e85d971",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Baton Rouge, East Baton Rouge Parish",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979656089?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=6A1DBBA29F039BC23829CB162DE3A33CE8FD1F1D",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "dec08ed1a726",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Topeka, Shawnee County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979655850?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=DF1B8E19619132BAED2EE6A8878DBFBE65C94FCA",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "fb8bc92271c5",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "State House, Lancaster County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979654138?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=0C6CCDF7253CDBA23354CF95C52C7E47CBE19FE6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "c9cced4c58ad",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Des Moines, Polk County",
-      "remote": true,
-      "url": "https://www.adzuna.com/land/ad/5979652960?se=1uGoI7fp8RGTBqd1GswT4A&utm_medium=api&utm_source=638f9cc6&v=18DABC8EEA1541A0792183D75557B97D063A06ED",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "5642615c3539",
-      "title": "Program Manager - Carrier Transition Team (CX",
-      "company": "Phoenix Group of Virginia",
-      "location": "Hampton Roads, Hampton City",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5979844078?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Position Summary: Phoenix Group seeks an experienced Program Manager in Newport News, VA, to lead the Carrier Transition Team (CXT) supporting aircraft carrier RCOH. Oversees technical teams, contract performance, cost, schedule, staffing, and risk while coordinating with Navy leadership, Ship\u2019s Force, and shipyard personnel. Requires extensive Navy program management and CVN experience, U.S. citizenship, and SECRET clearance eligibility. Position Description: Phoenix Group is seeking a Program\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "2780c3bc292d",
-      "title": "Content & Experience Analyst",
-      "company": "Stanley Black & Decker",
-      "location": "UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5979792053?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The team works with cross-functional partners to improve customer experience and drive growth through content management. What you will do Manage new product development setup process at The Home Depot. Syndicate marketing data to distributors and third-party vendors. What they look for BA/BS in Marketing or related field with 2-3 years relevant experience. Demonstrated track record in meeting sales goals and problem solving. Experience with Microsoft Office Suite and market analysis.",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "99bfda5a1c98",
-      "title": "Customer Experience Specialist",
-      "company": "Global 4",
-      "location": "Horsham, West Sussex",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5979403550?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Role Purpose The Customer Experience Specialist serves as the primary point of contact and coordinator for unmanaged customers who require additional support, guidance or intervention, ensuring they receive a consistently high standard of service while their query, concern or complaint is being resolved throughout their journey with Global 4. Working closely with Customer Experience Managers, Billing, Projects, Credit Control, Sales Support, Sales and operational teams, the role is responsible \u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "edffc92149b9",
-      "title": "Business Improvement and Customer Experience Manager",
-      "company": "Solihull Metropolitan Borough Council",
-      "location": "UK",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/details/5979100142?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Business Improvement and Customer Experience Manager Property Services Band F \u00a346,579 - \u00a353,051 We're looking for a Business Improvement and Customer Experience Manager to join our Property Services management team and play a key role in driving performance, service improvement and innovation across a diverse and high-profile service area. This is an exciting opportunity for a proactive and solution-focused professional who can challenge existing ways of working, identify opportunities for impr\u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "593116fa9155",
-      "title": "Customer Experience Analyst Bilingual",
-      "company": "GM Financial",
-      "location": "Toronto, Ontario",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979430914?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Job Responsibility: Overview: Why GM Financial? GM Financial is the wholly owned captive finance subsidiary of General Motors. We are a global provider of auto finance solutions. We offer attractive retail financing and lease programs to meet the needs of each customer. We also offer commercial lending products to dealers to help them finance and grow their businesses. At GM Financial, we are looking for people who want to embark on an exciting career journey. Our team members define and shape \u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "ba779e18f26c",
-      "title": "Customer Experience and Process Improvement Analyst",
-      "company": "Hydro Ottawa",
-      "location": "Ottawa, Ottawa region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979394747?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Please Note: If you are a current Hydro Ottawa employee with access to Workday, apply to this job via the Workday application. At Hydro Ottawa, we empower the lives of the people in the communities we serve. As the electricity distributor to the Nation\u2019s Capital, our work powers all the essential activities that make up our lives - at home, at work and at play. And as Ontario\u2019s largest municipally-owned producer of green power, we are leading the way to a greener tomorrow. We are looking for tr\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "f7b0a74ea30e",
-      "title": "Customer Experience Associate Clarenville Part Time",
-      "company": "Scotiabank",
-      "location": "Clarenville, Clarenville region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979430971?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Job Responsibility: Requisition ID: 198971 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of \u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "d2214baa1f92",
-      "title": "Customer Experience Associate - Port Perry (15 hours/week)",
-      "company": "Scotiabank",
-      "location": "Port Perry, Durham region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213883?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 280176 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "c00019480101",
-      "title": "Customer Experience Associate - Lytton Branch, BC (26.25Hours/Week)",
-      "company": "Scotiabank",
-      "location": "Lytton, Thompson-Nicola",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213882?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 275447 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "6a7518835a20",
-      "title": "Customer Experience Associate - Brampton Main (15 Hours/Week)",
-      "company": "Scotiabank",
-      "location": "Brampton, Peel region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213887?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 280421 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "39aa082baec5",
-      "title": "Customer Experience Associate - Elgin Mills & Leslie (30 hours/week)",
-      "company": "Scotiabank",
-      "location": "Richmond Hill, York region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213885?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 279993 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "984ee4467761",
-      "title": "Customer Experience Associate - Yaletown, Vancouver, BC(30Hours/Week)",
-      "company": "Scotiabank",
-      "location": "Greater Vancouver, British Columbia",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213877?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 276879 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "94c1594da3cc",
-      "title": "Customer Experience Associate - Hazeldean, Kanata - 15 hours/week",
-      "company": "Scotiabank",
-      "location": "Kanata, Ottawa region",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213884?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 280285 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "29881f2933ee",
-      "title": "Customer Experience Associate - Langley Financial Centre, Langley BC (18.75hrs/week)",
-      "company": "Scotiabank",
-      "location": "Langley, Greater Vancouver",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213889?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 280404 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role As a Customer Experience Associate, you are the face, character and heart of our branches. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. Our Customer Experience Associates are people-centric and connect with customers in a relatable way. As an essential member of the Canadian Banking\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "0bf6919ba7bb",
-      "title": "Customer Experience Administrator",
-      "company": "Building and Plumbing Commission",
-      "location": "Melbourne, Melbourne Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5979367359?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Play a role in helping consumers and practitioners get the support and information they need and the service they deserve! Multiple fixed term positions available, with varying contract durations. About the Role: We are seeking multiple fixed-term Customer Experience Administrators to join the BPC until 30 June 2027. Opportunities are available for both a full-time basis and part-time basis (0.6 FTE, equivalent to 3 days per week). As the BPC's role continues to grow, we are seeking Customer Ex\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "10460507b546",
-      "title": "Customer Communications & Experience Lead \u2014 12-Month Contract",
-      "company": "Westpac",
-      "location": "The Rocks, Sydney",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5979206824?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Westpac is seeking a Senior Manager, Customer Communications & Experience in Sydney to lead strategy and delivery of customer communications that build trust and improve experiences across channels. You will manage multiple initiatives, translate complex changes into clear messages, and drive CX-led communication while coaching the team for continuous improvement. The role emphasizes stakeholder management, data-driven decision making, and delivering high-quality customer outcomes in a regulate\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "744e34dd7ae7",
-      "title": "Customer Experience Administrator",
-      "company": "Building and Plumbing Commission",
-      "location": "Melbourne, Melbourne Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5979047561?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Multiple fixed term positions available, with varying contract durations. About the Role: We are seeking multiple fixed-term Customer Experience Administrators to join the BPC until 30 June 2027. Opportunities are available for both a full-time basis and part-time basis (0.6 FTE, equivalent to 3 days per week). As the BPC's role continues to grow, we are seeking Customer Experience Administrators to support the Consumer & Practitioner Service Centre. This frontline team plays a critical role in\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "293b62d98d1e",
-      "title": "Customer Experience Administrator",
-      "company": "Victorian Government",
-      "location": "Melbourne CBD, Melbourne",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5978985414?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Multiple fixed term positions available, with varying contract durations. About the Role: We are seeking multiple fixed-term Customer Experience Administrators to join the BPC until 30 June 2027. Opportunities are available for both a full-time basis and part-time basis (0.6 FTE, equivalent to 3 days per week). As the BPC's role continues to grow, we are seeking Customer Experience Administrators to support the Consumer & Practitioner Service Centre. This frontline team plays a critical role in\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "de10feaa16be",
-      "title": "People Analytics Manager",
-      "company": "BAE Systems",
-      "location": "Australia",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5978985486?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Job Location: We offer a range of hybrid and flexible working arrangements and with flexibility on working locations \u2013 please speak to your recruiter about the options for this particular role. Who we are: Join BAE Systems and you'll be part of something bigger. As a valued member of our global colleague network, you'll bring your unique skills and perspectives to help pioneer progress and protect what matters most. You'll be trusted to play your part in delivering the advanced, technology-led \u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "e1ac916222b2",
-      "title": "People Analytics Officer (Health Manager Level 2)",
-      "company": "Sydney Local Health District",
-      "location": "Inner West, Sydney Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5978744484?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Employment Type : Permanent Full Time; 38 hours per week Position Classification : Health Manager Level 2 Remuneration : $118,821 - $140,201 per annum  Superannuation Location : Concord Repatriation General Hospital Requisition ID : REQ709593 Join SLHD as a People Analytics Officer and turn complex workforce data into clear, actionable insights! Support innovation and strategic decisions across the District! About the Role The People Analytics Officer is responsible for providing reports, repor\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "27a74a556e3c",
-      "title": "Senior Director, Employee Experience Delivery and Operational Governance",
-      "company": "Oracle Corporation",
-      "location": "Nashville, Davidson County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5979978981?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Job-ID: 350626 Category: Product and Research Location: Nashville, TN, United States Schedule: Full time Posted: 2026-11-16 Closes: 2027-05-15 Role: People Manager Job Type: Regular Employee Does this position require a security clearance?: No Years: 10 years Applicants are required to read, write, and speak the following languages: English About the business Our vision is for Oracle employees to have a frictionless experience with the systems they use every day. Employees should find what they\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "02ca82a67941",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Phoenix, Maricopa County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197354?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "8f11a4a84306",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Des Moines, Polk County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197393?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "9619a6cc4891",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Savannah, Chatham County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197384?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "d084646eb7c5",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Lockwood, Yellowstone County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197428?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "baa679089371",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Lakewood, Saint Louis County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197420?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "db0f8df7117c",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Springfield, Hampden County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197414?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "6e1824678f83",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Stratmoor Hills, El Paso County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197374?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "0ebdd17db566",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Highland Park, Dallas",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197499?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "4b4c61f8c422",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Newark, Essex County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197453?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "0fb69d1bd2a0",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Salt Lake City, Salt Lake County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197496?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "75cc642349ad",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Cloverdale, Shelby County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197508?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "ab07aba74f15",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Manchester, Hillsborough County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197446?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "0d0dd9fa05c0",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Westover, Monongalia County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197519?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "fc260751aac3",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Detroit, Wayne County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197417?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "9a17b2c5b806",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Beachs Corner, Bonneville County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197388?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "1332a87e97c9",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "New Orleans, Orleans Parish",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197398?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "84553af532c1",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Marquette, Marquette County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197418?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "a2a26f95bdbf",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Newburgh Heights, Cuyahoga County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197478?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "cc7dd4c2f2c1",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Kansas City, Jackson County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197426?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "5e7f83a49f50",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Bangor, Penobscot County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197409?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "26e66b1c425c",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Hartford, Hartford County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197376?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "a1f8823741b3",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Galena Park, Harris County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197486?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "ff4408f1af92",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Wichita, Sedgwick County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197406?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "a9c80e236f51",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Little Rock, Pulaski County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197360?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "c92b5e86daf7",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Bridgeport, Fairfield County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197372?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "58904ce60392",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Warr Acres, Oklahoma County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197471?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "b63ee039767a",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Missoula, Missoula County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197444?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "77f7308aa51e",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Tysons Corner, Fairfax County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197501?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "69bbb809e6df",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Rock Springs, Sweetwater County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197514?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "3d9a02f69f8a",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Ustick, Ada County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197392?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "dce5504f80a4",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Columbus, Muscogee County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197396?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "d57443437275",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Rochester, Monroe County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197455?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "5cd890aadc02",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Cincinnati, Hamilton County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197468?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "43e83f4a229a",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Roanoke, Roanoke County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197506?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "614fefcc2476",
-      "title": "Employee Listening & Insights Associate Analyst (Remote, US)",
-      "company": "Maximus",
-      "location": "Reno, Washoe County",
-      "remote": true,
-      "url": "https://www.adzuna.com/details/5980197442?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "The Employee Listening & Insights Associate Analyst is an entry point into the HR Strategy & Transformation career track at Maximus, developing foundational skills as a multi-skilled problem-solving resource deployed through engagements across the HRST. Reporting into the team's leadership layer, the Associate Analyst works under close supervision to support research, data gathering, and basic analysis across the five service lines, building broad exposure and foundational capability under the \u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "e6d402390c7f",
-      "title": "Head of Business Process and Customer Experience",
-      "company": "Loom Talent Limited",
-      "location": "Leicester, Leicestershire",
-      "remote": false,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980049205?se=ol82Un7q8RGiA8FNFPybOg&utm_medium=api&utm_source=638f9cc6&v=727A8C39B880D7BD6E2E85AB04DF57AF821030A8",
-      "posted": "2026-11-26",
-      "description": "Head of Business Process & Customer Experience Competitive Salary Leicester | Full-time | Site-based Loom Talent are delighted to be partnering with a growing logistics business in Leicestershire to recruit a Head of Business Process & Customer Experience. This is a fantastic opportunity for someone who enjoys looking at the bigger picture, challenging how things are done and making a genuine difference to how a business operates. Working closely with the Managing Director and wider leadership \u2026",
-      "source": "adzuna",
-      "country": "GB",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "dfdf743dc72c",
-      "title": "Customer Experience Lead - Broadway & Macdonald, Vancouver, BC(37.5Hours/Week)",
-      "company": "Scotiabank",
-      "location": "Greater Vancouver, British Columbia",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979213905?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Requisition ID: 280275 Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. About the role What you\u2019ll be doing\u2026 Our Customer Experience Leads are responsible for overseeing our high performing Retail Service teams. Scotiabank is a place where we put our customers first, and our priority is to help them achieve their financial goals. We are looking for an enthusiastic, driven individual who will lead and support our Customer Experience Associate\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "6f2119c8d72a",
-      "title": "Senior Business Analyst, Voice of Customer Insights",
-      "company": "Lightspeed Commerce",
-      "location": "Toronto, Ontario",
-      "remote": false,
-      "url": "https://www.adzuna.ca/details/5979400347?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Hi there! Thanks for stopping by  Are you actively looking for a new opportunity? Or just checking the market? Well\u2026 you might just be in the right place! We\u2019re looking for a Senior Business Analyst, VoC Insights who will own the business strategy, implementation, and enablement of Lightspeed's customer health score program. You sit at the intersection of customer data, CX operations, and commercial decision-making, turning customer health signals into an accurate, robust and consistent view of\u2026",
-      "source": "adzuna",
-      "country": "CA",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "8f6d602b6143",
-      "title": "ANZ Sales Director: Growth & Customer Experience Leader",
-      "company": "Apple, Inc.",
-      "location": "The Rocks, Sydney",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5979208006?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Apple, Inc. in Sydney, Australia seeks a Sales Director for ANZ to drive growth and revenue while delivering an exceptional customer experience. You will solve complex problems, collaborate with extended Apple teams, and model an inclusive culture that reflects Apple\u2019s values both internally and externally. You will lead a large, regional sales organization, balancing short-term results with sustainable long-term value for customers and the business. J-18808-Ljbffr",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "b4f967f0420a",
-      "title": "People Analytics Officer (Health Manager Level 2)",
-      "company": "NSW Health",
-      "location": "Sydney, Sydney Region",
-      "remote": false,
-      "url": "https://www.adzuna.com.au/details/5979374418?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Employment Type : Permanent Full Time; 38 hours per week Position Classification : Health Manager Level 2 Remuneration : $118,821 - $140,201 per annum  Superannuation Location : Concord Repatriation General Hospital Requisition ID : REQ709593 Join SLHD as a People Analytics Officer and turn complex workforce data into clear, actionable insights! Support innovation and strategic decisions across the District! About the Role The People Analytics Officer is responsible for providing reports, repor\u2026",
-      "source": "adzuna",
-      "country": "AU",
-      "tags": [
-        "ex",
-        "insights"
-      ]
-    },
-    {
-      "id": "f1847d663edf",
-      "title": "Director HR Employee Customer Experience",
-      "company": "UT Southwestern",
-      "location": "Dallas, Texas",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5980245791?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "WHY UT SOUTHWESTERN? With over 75 years of excellence in Dallas-Fort Worth, Texas, UT Southwestern is committed to excellence, innovation, teamwork, and compassion. As a world-renowned medical and research center, we strive to provide the best possible care, resources, and benefits for our valued employees. Ranked as the No. 1 hospital in Dallas-Fort Worth according to U.S. News & World Report , we invest in you with opportunities for career growth and development to align with your future goal\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "insights"
-      ]
-    },
-    {
-      "id": "9060fefb7a8f",
-      "title": "Manager, Customer Experience - Training & Voice of Customer (Aftersales)",
-      "company": "Mitsubishi Motors",
-      "location": "Franklin, Williamson County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5980238708?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Join the Mitsubishi Motors North America (MMNA) Team! At Mitsubishi Motors NA, we are driving innovation, quality, and excellence in the automotive industry. Our commitment to delivering cutting-edge vehicles goes hand in hand with our dedication to fostering a dynamic and inclusive work environment. Our team members are the driving force behind our success, and we believe in empowering individuals to contribute their unique skills and perspectives. We are a collaborative and forward-thinking t\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx"
-      ]
-    },
-    {
-      "id": "bffffc545f7a",
-      "title": "Customer Experience Program Manager-1",
-      "company": "Point32Health",
-      "location": "Canton, Norfolk County",
-      "remote": false,
-      "url": "https://www.adzuna.com/details/5980238922?utm_medium=api&utm_source=638f9cc6",
-      "posted": "2026-11-26",
-      "description": "Who We Are Point32Health is a leading not-for-profit health and well-being organization dedicated to delivering high-quality, affordable healthcare. Serving nearly 2 million members, Point32Health builds on the legacy of Harvard Pilgrim Health Care and Tufts Health Plan to provide access to care and empower healthier lives for everyone. Our culture revolves around being a community of care and having shared values that guide our behaviors and decisions. We\u2019ve had a long-standing commitment to i\u2026",
-      "source": "adzuna",
-      "country": "US",
-      "tags": [
-        "cx",
-        "xm"
       ]
     }
   ]
